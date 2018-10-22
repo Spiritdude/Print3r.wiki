@@ -11,7 +11,6 @@ Commands:
 - `slice`
 - `render`
 
-```
 ### Print (Convert & Slice & Print)
 ```
 % print3r print cube.scad
