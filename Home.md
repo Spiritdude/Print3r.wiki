@@ -4,6 +4,7 @@
 
 ```
 % print3r [<options>] <command> <file1> ...
+```
 
 Commands:
 - `print`
