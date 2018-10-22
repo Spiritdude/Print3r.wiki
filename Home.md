@@ -1,5 +1,36 @@
 **THIS DOCUMENTATION IS PRELIMINARY FOR AN UNPUBLISHED VERSION OF PRINT3R - WORK IN PROGRESS**
 
+## Commands
+
+```
+% print3r [<options>] <command> <file1> ...
+
+Commands:
+- `print`
+- `slice`
+- `render`
+
+```
+### Print (Convert & Slice & Print)
+```
+% print3r print cube.scad
+% print3r print cube.stl
+% print3r print cube.gcode
+```
+
+### Slice (Without Printing)
+```
+% print3r --output=cube.gcode slice cube.scad
+% print3r --output=cube.gcode slice cube.stl
+```
+
+### Render (View without Printing)
+```
+% print3r --output=test.png render cube.scad
+% print3r --output=test.png render cube.stl
+% print3r --output=test.png render cube.gcode
+```
+
 ## Printer Profiles
 For each printer you define a profile `settings/<slicer>/<name>` which you reference with `--printer=<name>` when calling `print3r`.
 
