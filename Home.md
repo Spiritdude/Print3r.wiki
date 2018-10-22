@@ -23,6 +23,13 @@ whereas
 - `@hollow` sets infill to 0
 - `@thin` sets wall/perimeters to 1
 
+### Profiles
+- `coarse`: rough/coarse quality (layer height = 80% nozzle diameter)
+- `medium`: average quality (layer height = 50% nozzle diameter)
+- `fine`: fine quality (layer height = 25% nozzle diameter)
+- `hollow`: infill 0%
+- `thin`: single wall/perimeter
+
 ### Filament Profiles
 Place macros for filament specifics into `settings/filament/<profile>`, for example.
 
