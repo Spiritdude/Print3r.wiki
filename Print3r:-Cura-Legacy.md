@@ -1,4 +1,7 @@
-Print3r supports CuraEngine 15.04 aka CuraEngine Legacy as you can download via:
+Print3r supports CuraEngine 15.04 aka CuraEngine Legacy; it's easier to use on the command-line than the current CuraEngine.
+
+## Install
+
 ```
 % git clone -b legacy https://github.com/Ultimaker/CuraEngine.git
 % cd CuraEngine
@@ -6,4 +9,5 @@ Print3r supports CuraEngine 15.04 aka CuraEngine Legacy as you can download via:
 % sudo cp build/CuraEngine /usr/local/bin/CuraEngineLegacy
 ```
 
-then you can use CuraEngine Legacy with `--slicer=cura-legacy`.
+## Usage
+Use CuraEngine Legacy with `--slicer=cura-legacy`.
