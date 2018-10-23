@@ -2,6 +2,17 @@ Print3r can use Cura -  more precisely the CuraEngine, which is embedded in Cura
 
 Use CuraEngine as slicer with `--slicer=cura` when calling `print3r`.
 
+## Install
+
+Either go to and build it yourself or on Debian/Ubuntu:
+```
+sudo apt install curaengine
+```
+
+## Usage
+
+As mentioned, CuraEngine is hard to use via command-line, because hardly any documentation is available despite being Open Source, and the actual settings are interdependent which are defined in the definitions like `fdmprinter.def.json` and requires a script-engine executing the dependencies.
+
 ## Infill vs Infill Line Distance
 
 By default the infill density aka `infill_spars_density` [%] isn't available directly instead the `infill_line_distance` is the low-level setting with this relation as stated in `fdmprinter.def.json`, rewritten in pseudo code for readability:
