@@ -1,4 +1,6 @@
-Print3r can use Cura -  more precisely the CuraEngine, which is embedded in Cura, which isn't readily to use in command-line mode but it's doable with these few hints:
+Print3r can use Cura -  more precisely the CuraEngine, which is embedded in Cura, which isn't readily to use in command-line mode but it's doable with these few hints. 
+
+Reference CuraEngine as slicer with `--slicer=cura` when calling `print3r`.
 
 ## Infill vs Infill Line Distance
 
