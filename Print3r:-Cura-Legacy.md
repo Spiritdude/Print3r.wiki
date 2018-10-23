@@ -1,4 +1,4 @@
-Print3r supports CuraEngine 15.04 aka CuraEngine Legacy; it's easier to use on the command-line than the current CuraEngine.
+**Print3r** supports **CuraEngine 15.04** aka **CuraEngine Legacy**; it's easier to use on the command-line than the current CuraEngine.
 
 ## Install
 
