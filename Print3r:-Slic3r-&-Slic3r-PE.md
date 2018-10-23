@@ -1,4 +1,4 @@
-Print3r works natively with Slic3r and Slic3r Prusa Edition aka Slic3r PE with its command-line interface.
+**Print3r** works natively with **Slic3r** and **Slic3r Prusa Edition** aka **Slic3r PE**, both with their command-line interfaces.
 
 ## Install
 
