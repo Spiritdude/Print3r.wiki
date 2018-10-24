@@ -76,6 +76,19 @@ Follow slicers are supported via `--slicer=<slicer>`:
 
 `settings/<slicer>/base.ini` contains the base settings for a particular slicer.
 
+Common settings:
+
+Slic3r | Cura
+--- | --- |
+`fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
+`nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
+`filament_diameter` [mm] | `material_diameter` [mm]
+`layer_height` [mm] | `layer_height` [mm]
+`top_solid_layers` [int] | `top_layers` [int]
+`bottom_solid_layers` [int] | `bottom_layers` [int] 
+`perimeters` [int] | `wall_thickness` [mm]
+`retraction_length` [mm] | `retraction_amount` [mm]
+
 ## Gcode Console (gconsole)
 
 ```
