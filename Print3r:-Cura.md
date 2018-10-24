@@ -13,7 +13,18 @@ sudo apt install curaengine
 
 As mentioned, CuraEngine is hard to use via command-line, because hardly any documentation is available despite being Open Source, and the actual settings are interdependent which are defined in the definitions like `fdmprinter.def.json` and requires a script-engine executing the dependencies.
 
-## Infill vs Infill Line Distance
+
+### Start Gcode
+
+CuraEngine and Cura (GUI/App) 3.5.0 append the Start Gcode (`machine_start_gcode`) to an existing Gcode which heats up the bed (`machine_bed_temperature_layer_0`) and the nozzle (`material_print_temperature_layer_0`) for the 1st layer:
+```
+M190 S60 ; heat up bed and wait until temperature is reached 
+M109 S200 ; heat up nozzle and wait until temperature is reached
+<START GCODE COMES HERE>
+```
+So, your Start Gcode only takes effect when the bed and nozzle has heated up in sequence (not in parallel), which can be several minutes - that time is wasted essentially as you could use that time to home and reposition head for printing.
+
+### Infill vs Infill Line Distance
 
 By default the infill density aka `infill_spars_density` [%] isn't available directly instead the `infill_line_distance` is the low-level setting with this relation as stated in `fdmprinter.def.json`, rewritten in pseudo code for readability:
 ```
