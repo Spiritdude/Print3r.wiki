@@ -74,7 +74,7 @@ Follow slicers are supported via `--slicer=<slicer>`:
 - `cura-legacy`: CuraEngine 15.04 with old profiles
 - `cura`: CuraEngine 3.x or later
 
-`settings/<slicer>/base.ini` or `settings/<slicer>/base.json` contains the base settings for a particular slicer.
+`settings/<slicer>/base.ini` contains the base settings for a particular slicer.
 
 ## Gcode Console (gconsole)
 
