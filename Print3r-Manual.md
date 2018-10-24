@@ -78,7 +78,7 @@ Follow slicers are supported via `--slicer=<slicer>`:
 
 Common settings:
 
-Slic3r | Cura
+Slic3r & Slic3 PE | Cura | Cura Legacy
 --- | --- |
 `fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
 `nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
