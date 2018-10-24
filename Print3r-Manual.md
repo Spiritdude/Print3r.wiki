@@ -78,16 +78,16 @@ Follow slicers are supported via `--slicer=<slicer>`:
 
 Common settings:
 
-Slic3r & Slic3 PE | Cura | Cura Legacy
---- | --- | --- 
-`fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
-`nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
-`filament_diameter` [mm] | `material_diameter` [mm]
-`layer_height` [mm] | `layer_height` [mm]
-`top_solid_layers` [int] | `top_layers` [int]
-`bottom_solid_layers` [int] | `bottom_layers` [int] 
-`perimeters` [int] | `wall_thickness` [mm]
-`retraction_length` [mm] | `retraction_amount` [mm]
+Print3r | Slic3r & Slic3 PE | Cura | Cura Legacy
+--- | --- | --- | --- 
+`fill_density` [%] | `fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
+`nozzle_diameter` [mm] | `nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
+`filament_diameter` [mm] | `filament_diameter` [mm] | `material_diameter` [mm]
+`layer_height` [mm] | `layer_height` [mm] | `layer_height` [mm]
+`top_layers` [int] | `top_solid_layers` [int] | `top_layers` [int]
+`bottom_layers` [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
+`perimeters` [int] | `perimeters` [int] | `wall_thickness` [mm]
+`retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
 
 ## Gcode Console (gconsole)
 
