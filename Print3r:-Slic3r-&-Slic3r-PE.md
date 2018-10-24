@@ -15,3 +15,12 @@ or on Debian/Ubuntu:
 ## Usage
 
 In order to support all settings via command line, a temporary profile is created on the fly which is passed to `slic3r` or `slic3r-prusa`, so you are not limited to their command-line arguments but its full set of settings.
+
+## Start Gcode
+
+The Start Gcode (`start_gcode`) is executed at first before bed and nozzle is heated up:
+
+```
+<START GCODE>
+... ; Gcode created by slic3r / slic3r-pe
+```
