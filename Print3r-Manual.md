@@ -86,8 +86,10 @@ Print3r | Slic3r & Slic3 PE | Cura
 `layer_height` [mm] | `layer_height` [mm] | `layer_height` [mm]
 `top_layers` [int] | `top_solid_layers` [int] | `top_layers` [int]
 `bottom_layers` [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
-`perimeters` [int] | `perimeters` [int] | `wall_thickness` [mm]
+`perimeters` [int] | `perimeters` [int] | `wall_line_count` [int]
 `retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
+
+CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage, e.g. `wall_thickness` [mm] is accepted but ignored, solely `wall_line_count` [int] is considered.
 
 ## Gcode Console (gconsole)
 
