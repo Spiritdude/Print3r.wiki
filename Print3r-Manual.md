@@ -92,8 +92,8 @@ Print3r | Slic3r & Slic3 PE | Cura
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
  n/a | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
  n/a | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
-n/a | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
-n/a | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
+`start_gcode` | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
+`end_gcode` | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
 
 CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage, e.g. `wall_thickness` [mm] is accepted but ignored, solely `wall_line_count` [int] is considered.
 
