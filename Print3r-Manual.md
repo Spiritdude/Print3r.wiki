@@ -88,10 +88,10 @@ Print3r | Slic3r & Slic3 PE | Cura
 `bottom_layers` [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
 `perimeters` [int] | `perimeters` [int] | `wall_line_count` [int]
 `retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
-| `first_layer_height` [mm] | `layer_height_layer_0` [mm]
-| `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
-| `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
-| `first_lauer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
+- | `first_layer_height` [mm] | `layer_height_layer_0` [mm]
+- | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
+- | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
+- | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
 
 CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage, e.g. `wall_thickness` [mm] is accepted but ignored, solely `wall_line_count` [int] is considered.
 
