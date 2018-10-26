@@ -35,11 +35,20 @@ Commands:
 For each printer you define a profile `settings/<slicer>/<name>` which you reference with `--printer=<name>` when calling `print3r`.
 
 The most common settings are:
+- `machine_name`: name of machine (e.g. type + number)
 - `machine_width`: build width (X) [mm]
 - `machine_depth`: build depth (Y) [mm]
 - `machine_height`: build height (Z) [mm]
-- `nozzle_diameter`: diameter of nozzle [mm]
-- `filament_diameter`: diameter of the filament/material [mm]
+- `nozzle_diameter`: diameter of nozzle [mm] (e.g. `0.4`mm)
+- `filament_diameter`: diameter of the filament/material [mm] (e.g. `1.75`mm)
+- `fill_density`: fill density [%] (e.g. `20`%)
+- `layer_height`: layer height [mm] (max. 80% of nozzle diameter)
+- `perimeters`: amount of lines for wall [int] (e.g. 2)
+- `top_layers`: amount of top layers [int] (e.g. 2)
+- `bottom_layers`: amount of bottom layers [int] (e.g. 2)
+- `start_gcode`: Gcode to execute at start of print (Note: slicers sometimes preheat nozzle/bed first and then execute this code)
+- `end_gcode`: Gcode to execute at end of print
+- `retraction_length`: general length of retraction [mm] (e.g. `2`mm)
 
 ## Filament Profiles & General Profiles
 
