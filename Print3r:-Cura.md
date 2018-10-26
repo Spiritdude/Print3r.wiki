@@ -45,6 +45,6 @@ infill_line_distance = infill_sparse_density == 0 ? 0 :
 
 For **0.4mm nozzle** printing a **0.4mm line width** in general:
 ```
-infill_line_distance = (0.4 * 100) / infill_sparse_density;
+infill_line_distance = (0.4 * 100) / infill_sparse_density * 2
 ```
-so for 20% infill you get `infill_line_distance` = 2mm.
+so for 20% infill you get `infill_line_distance` = 4mm if `infill_pattern` = `grid`
