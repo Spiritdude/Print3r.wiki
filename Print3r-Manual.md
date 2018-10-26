@@ -35,7 +35,7 @@ Commands:
 For each printer you define a profile `settings/<slicer>/<name>` which you reference with `--printer=<name>` when calling `print3r`.
 
 The most common settings are:
-- `machine_name`: name of machine (e.g. type + number)
+- `machine_name`: name of machine (e.g. "Prusa i3 MK3 #1")
 - `machine_width`: build width (X) [mm]
 - `machine_depth`: build depth (Y) [mm]
 - `machine_height`: build height (Z) [mm]
