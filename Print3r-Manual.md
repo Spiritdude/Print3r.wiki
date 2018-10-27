@@ -1,6 +1,6 @@
 **THIS DOCUMENTATION IS PRELIMINARY FOR AN UNPUBLISHED VERSION OF PRINT3R - WORK IN PROGRESS**
 
-## Commands
+## Usage
 
 ```
 % print3r [<options>] <command> <file1> ...
