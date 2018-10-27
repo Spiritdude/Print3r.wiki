@@ -6,7 +6,7 @@
 % print3r [<options>] <command> <file1> ...
 ```
 
-Commands:
+commands:
 - `print`
 - `slice`
 - `render`
