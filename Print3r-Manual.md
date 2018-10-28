@@ -7,9 +7,10 @@
 ```
 
 commands:
-- `print`
-- `slice`
-- `render`
+- `print`: print the part (and perform necessary conversions to achieve print)
+- `slice`: just slice the part to gcode
+- `preview`: preview print as gcode
+- `render`: render image of print
 
 ### Print (Convert & Slice & Print)
 ```
@@ -22,6 +23,13 @@ commands:
 ```
 % print3r --output=cube.gcode slice cube.scad
 % print3r --output=cube.gcode slice cube.stl
+```
+
+### Preview (Preview without Printing)
+```
+% print3r preview cube.scad
+% print3r preview cube.stl
+% print3r preview cube.gcode
 ```
 
 ### Render (View without Printing)
