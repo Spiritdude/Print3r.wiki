@@ -31,6 +31,62 @@ commands:
 % print3r --output=test.png render cube.gcode
 ```
 
+## Usage Overview
+
+```
+Print3r (print3r) 0.1.1 USAGE: [<options>] <cmd> <file1> [<...>]
+
+   options:
+      --verbose or -v or -vv  increase verbosity
+      --quiet or -q           no output except fatal errors
+      --baudrate=<n>          set baudrate, default: 115200
+      --device=<d>            set device, default: /dev/ttyUSB0
+      --slicer=<slicer>       set slicer, default: cura
+                                 slic3r, slic3r-pe, cura-legacy
+      --printer=<config.ini>  config of printer, default: ashtar-k-40x30
+      --version               display version and exit
+      --output=<file>         define output file for 'slice' and 'render' command
+      part preprocessing:
+         --random-placement   place print randomly on the bed
+         --auto-center        place print in the center
+         --multiply-part=<n>  multiply part(s)
+         --scale=<x>,<y>,<z>     scale part x,y,z (absolute if 'mm' is appended)
+         --scale=<f>             scale part f,f,f
+         --rotate=<x>,<y>,<z>    rotate x,y,z
+         --translate=<x>,<y>,<z> translate x,y,z
+         --mirror=<x>,<y>,<z>    mirror x,y,z (0=keep, 1=mirror)
+         --<key>=<value>      include any valid slicer option (e.g. slic3r --help)
+
+   commands:
+      slice <file.stl|amf..>  slice file to gcode (.stl, .amf, .obj, .3mf)
+         slice <file.scad>
+      print <file.gcode>      print gcode
+         print <file.stl>     slice & print in one go
+         print <file.scad>    convert, slice & print in one go
+      render <file.gcode>     render an image (use '--output=sample.png' or so)
+         render <file.stl>
+         render <file.scad>
+      gcode <code1> [...]     send gcode lines
+      gconsole                start gcode console
+      help
+   
+   examples:
+      ln -s my_printer.ini default.ini --OR-- export PRINT3R "printer=my_printer.ini"
+      print3r slice cube.stl
+      print3r --layer-height=0.2 --output=test.gcode slice cube.stl
+      print3r --printer=ender3.ini --device=/dev/ttyUSB1 print test.gcode
+      print3r --printer=corexy.ini --device=/dev/ttyUSB2 --nozzle-diameter=0.5 --layer-height=0.4 --fill-density=0 print cube.stl
+      print3r print cube.scad
+      print3r gcode 'G28 X Y' 'G1 X60' 'G28 Z'
+      print3r gconsole
+      == Print3r: Gcode Console (gconsole) - use CTRL-C or 'exit' or 'quit' to exit
+         for valid Gcode see https://reprap.org/wiki/G-code
+         conf: device /dev/ttyUSB0, connected
+      > M115
+      ...
+
+```
+
 ## Printer Profiles
 For each printer you define a profile `settings/<slicer>/<name>` which you reference with `--printer=<name>` when calling `print3r`.
 
