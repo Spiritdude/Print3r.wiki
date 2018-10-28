@@ -11,6 +11,8 @@ commands:
 - `slice`: just slice the part to gcode
 - `preview`: preview print as gcode
 - `render`: render image of print
+- `gcode`: send Gcode from command-line
+- `gconsole`: start Gcode console to interactively send commands
 
 ### Print (Convert & Slice & Print)
 ```
