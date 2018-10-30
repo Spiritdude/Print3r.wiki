@@ -161,10 +161,10 @@ Print3r | Slic3r & Slic3 PE | Cura |
 `layer_height` [mm] | `layer_height` [mm] | `layer_height` [mm]
 `top_layers` [int] | `top_solid_layers` [int] | `top_layers` [int]
 `bottom_layers` [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
-`top_thickness` [mm] |  - | - 
-`bottom_thickness` [mm] | - | - 
+`top_thickness` [mm] |  1) | 1) 
+`bottom_thickness` [mm] | 1) | 1) 
 `perimeters` [int] | `perimeters` [int] | `wall_line_count` [int]
-`wall_thickness` [mm] | - | - 
+`wall_thickness` [mm] | 1) | 1) 
 `retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
  n/a | `first_layer_height` [mm] | `layer_height_layer_0` [mm]
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
@@ -174,6 +174,9 @@ Print3r | Slic3r & Slic3 PE | Cura |
 `end_gcode` [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
 n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
 n/a | n/a | `support_type` ['buildplate','everywhere']
+
+Legend:
+1) those will be calculated and rounded up
 
 Note: CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage, e.g. `wall_thickness` [mm] is accepted but ignored, solely `wall_line_count` [int] is considered.
 
