@@ -8,7 +8,7 @@ Use CuraEngine as slicer with `--slicer=cura` when calling `print3r`.
 - remove `libprotobuf-dev`
 - remove `libarcus-dev`
 - build `libprotobuf` and `libArcus` according the build instructions at [CuraEngine](https://github.com/Ultimaker/CuraEngine)
-- eventually `sudo make install` within CuraEngine `build/` to install `CuraEngine`.
+- eventually `sudo make install` within CuraEngine `build/` to install `CuraEngine` system-wide and `print3r` will use it.
 
 ## Usage
 
