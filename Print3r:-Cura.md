@@ -4,7 +4,7 @@ Use CuraEngine as slicer with `--slicer=cura` when calling `print3r`.
 
 ## Install
 
-Note: As of Ubuntu 18.04 LTS or equivalent Debian, the `cura-engine` package is outdated and not supported, but the current [CuraEngine](https://github.com/Ultimaker/CuraEngine) is, which is a bit of a hassle to build:
+**Note:** As of Ubuntu 18.04 LTS or equivalent Debian, the `cura-engine` package is outdated and not supported, but the current [CuraEngine](https://github.com/Ultimaker/CuraEngine) is, which is a bit of a hassle to build:
 - remove `libprotobuf-dev`
 - remove `libarcus-dev`
 - build `libprotobuf` and `libArcus` according the build instructions at [CuraEngine](https://github.com/Ultimaker/CuraEngine)
