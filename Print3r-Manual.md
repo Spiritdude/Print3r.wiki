@@ -171,7 +171,7 @@ Print3r | Slic3r & Slic3 PE | Cura |
  `first_layer_height` [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
  `first_layer_temperature` [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
- n/a | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
+ `first_layer_bed_temperature` [C] | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
  `first_layer_speed` [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
 `start_gcode` [gcode] | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
 `end_gcode` [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
