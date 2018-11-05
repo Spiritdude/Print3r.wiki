@@ -179,7 +179,7 @@ n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
 n/a | n/a | `support_type` ['buildplate','everywhere']
 n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shortest','random','sharpest_corner','back'] 1)
 
-1) Slic3r's Z seam alignment 'random' is truly random along the perimeter, whereas CuraEngine's 'random' alignment seeks a random corner of possible.
+1) Slic3r's Z seam alignment 'random' is truly random along the perimeter, whereas CuraEngine's 'random' alignment seeks a random corner if possible.
 
 Note: CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage, e.g. `wall_thickness` [mm] is accepted but ignored, solely `wall_line_count` [int] is considered.
 
