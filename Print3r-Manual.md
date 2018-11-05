@@ -168,7 +168,7 @@ Print3r | Slic3r & Slic3 PE | Cura |
 `perimeters` [int] | `perimeters` [int] | `wall_line_count` [int]
 `wall_thickness` [mm] | - | - 
 `retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
- `first_layer_height` [mm] | `first_layer_height` [mm] | `layer_height_layer_0` [mm]
+ `first_layer_height` [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
  `first_layer_temperature` [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
  n/a | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
