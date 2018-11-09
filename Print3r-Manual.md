@@ -99,53 +99,8 @@ Print3r (print3r) 0.1.6 USAGE: [<options>] <cmd> <file1> [<...>]
 
 ```
 
-## Printer Profiles
-For each printer you define a profile `settings/<slicer>/<name>` which you reference with `--printer=<name>` when calling `print3r`.
-
-The most common settings are:
-- `machine_name`: name of machine (e.g. `Prusa i3 MK3 #1`)
-- `machine_width`: build width (X) [mm]
-- `machine_depth`: build depth (Y) [mm]
-- `machine_height`: build height (Z) [mm]
-- `nozzle_diameter`: diameter of nozzle [mm] (e.g. `0.4`mm)
-- `filament_diameter`: diameter of the filament/material [mm] (e.g. `1.75`mm)
-- `fill_density`: fill density [%] (e.g. `20`%)
-- `layer_height`: layer height [mm] (e.g. `0.3`mm, max. 80% of nozzle diameter)
-- `perimeters`: amount of lines for wall [int] (e.g. 2)
-- `top_layers`: amount of top layers [int] (e.g. 2)
-- `bottom_layers`: amount of bottom layers [int] (e.g. 2)
-- `start_gcode`: Gcode to execute at start of print (Note: slicers sometimes preheat nozzle/bed first and then execute this code)
-- `end_gcode`: Gcode to execute at end of print
-- `retraction_length`: general length of retraction [mm] (e.g. `2`mm)
-
-## Filament Profiles & General Profiles
-
-Filament profiles and other group settings are called a 'macro', or a list of settings, which reside in
-`settings/<macro>` or `settings/<slicer>/<macro>` and can be reference in command-line as `@<macro>` like
-```
-% print3r @filament/prusament @medium @hollow @thin print models/cube.scad
-```
-whereas 
-- `@filament/prusament` is a macro which defines layer 0 and general print temperatures, perhaps even print speed
-- `@medium` defines the layer height (or general "print quality")
-- `@hollow` sets infill to 0
-- `@thin` sets wall/perimeters to 1
-
-### Profiles
-- `coarse`: rough/coarse quality (layer height = 80% nozzle diameter)
-- `medium`: average quality (layer height = 50% nozzle diameter)
-- `fine`: fine quality (layer height = 25% nozzle diameter)
-- `hollow`: infill 0%
-- `thin`: single wall/perimeter
-
-### Filament Profiles
-Place macros for filament specifics into `settings/filament/<profile>`, for example.
-
-### Other Profiles
-Place macros to `settings/<macro>` general settings and `settings/<slicer>/<macro>` for slicer specific settings.
-
-## Slicer Profiles
-Follow slicers are supported via `--slicer=<slicer>`:
+## Slicers
+Following slicers are supported via `--slicer=<slicer>`:
 - `slic3r`: Slic3r
 - `slic3r-pe`: Slic3r Prusa Edition
 - `cura-legacy`: CuraEngine 15.04 with old profiles
