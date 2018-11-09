@@ -1,4 +1,4 @@
-Print3r integrates [OpenSCAD](https://openscad.org/) nicely:
+**Print3r** integrates **[OpenSCAD](https://openscad.org/)** nicely:
 - print (or preview or slice) OpenSCAD files
 - print (or preview or slice) OpenSCAD code from command line
 
