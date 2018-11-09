@@ -73,13 +73,13 @@ Print3r (print3r) 0.1.6 USAGE: [<options>] <cmd> <file1> [<...>]
          --rotate=<x>,<y>,<z>    rotate x,y,z
          --translate=<x>,<y>,<z> translate x,y,z
          --mirror=<x>,<y>,<z>    mirror x,y,z (0=keep, 1=mirror)
-         --<key>=<value>      include any valid slicer option (e.g. slic3r --help)
+       --<key>=<value>        include any valid slicer option (e.g. slic3r --help)
 
    commands:
-      print <file>            print (convert & slice & print) part (.scad, .stl, .obj, .gcode)
-      slice <file>            slice file to gcode (.scad, .stl, .amf, .obj, .3mf)
-      preview <file>          slice & preview (.scad, .stl, .obj, .gcode)
-      render <file>           render an image (use '--output=sample.png' or so)
+      print <file> [...]      print (convert & slice & print) part(s) (.scad, .stl, .obj, .gcode)
+      slice <file> [...]      slice file(s) to gcode (.scad, .stl, .amf, .obj, .3mf)
+      preview <file> [...]    slice & preview (.scad, .stl, .obj, .gcode)
+      render <file> [...]     render an image (use '--output=sample.png' or so)
       gcode <code1> [...]     send gcode lines
       gconsole                start gcode console
       help
