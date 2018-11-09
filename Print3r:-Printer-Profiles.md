@@ -1,0 +1,76 @@
+
+For each printer you define a profile,  which you reference with `--printer=<name>` when calling `print3r`, 
+- `.../printer/<name>` which contains **slicer-independent** settings
+- `.../<slicer>/<name>` which contains **slicer-dependent** settings for fine-tuning
+
+which can reside:
+- `./settings/` (current directory when calling `print3r`)
+- `~/.config/print3r` or
+- `/usr/local/share/print3r/`
+
+The most common (slicer-independent) settings are:
+- `machine_name`: name of machine (e.g. `Prusa i3 MK3 #1`)
+- `machine_width`: build width (X) [mm]
+- `machine_depth`: build depth (Y) [mm]
+- `machine_height`: build height (Z) [mm]
+- `nozzle_diameter`: diameter of nozzle [mm] (e.g. `0.4`mm)
+- `filament_diameter`: diameter of the filament/material [mm] (e.g. `1.75`)
+- `temperature`: nozzle temperature [C] (e.g. `200`)
+- `fill_density`: fill density [%] (e.g. `20`)
+- `layer_height`: layer height [mm] (e.g. `0.3`mm, max. 80% of nozzle diameter)
+- `perimeters`: amount of lines for wall [int] (e.g. `2`) or
+- `wall_thickness`: thickness of walls [mm]
+- `top_layers`: amount of top layers [int] (e.g. `2`) or
+- `top_thickness`: top thickness [mm]
+- `bottom_layers`: amount of bottom layers [int] (e.g. 2) or
+- `bottom_thickness`: bottom thickness [mm] 
+- `start_gcode`: Gcode to execute at start of print (Note: slicers sometimes preheat nozzle/bed first and then execute this code)
+- `end_gcode`: Gcode to execute at end of print
+- `retraction_length`: general length of retraction [mm] (e.g. `2`mm)
+- `bed_temperature`: bed temperature [C] (e.g. `0` off, or `60`)
+
+## Adding New Printer
+
+1) `cd ~/.config/print3r`
+2) `cp default.ini myprinter.ini`
+3) edit `myprinter.ini`: set machine width, depth and height, nozzle diameter and filament diameter at least
+4) `print3r --printer=myprinter print ...`
+5) set environment variable `PRINT3R`:
+    - bash: `export PRINT3R printer=myprinter`
+    - csh: `setenv PRINT3R printer=myprinter`
+6) you may add more settings in the environment variable with ':' as separator
+
+## Macros
+
+Macros or group settings are a list of **slicer-independent settings**, which reside in
+`.../macro/<macro>` or `.../<slicer>/<macro>` and can be reference in command-line as `@<macro>` like
+```
+% print3r @filament/prusament @medium @hollow @thin print models/cube.scad
+```
+whereas 
+- `@filament/prusament` is a macro which defines layer 0 and general print temperatures, perhaps even print speed
+- `@medium` defines the layer height (or general "print quality")
+- `@hollow` sets infill to 0
+- `@thin` sets wall/perimeters to 1
+
+### Quality Macros
+- `coarse`: rough/coarse quality (layer height = 80% nozzle diameter)
+- `medium`: average quality (layer height = 50% nozzle diameter)
+- `fine`: fine quality (layer height = 25% nozzle diameter)
+
+## Misc Macros
+- `hollow`: infill 0%
+- `thin`: single wall/perimeter
+- `heavy`: top/bottom/wall 3 layers/3 perimeters, 30% fill density
+- `light`: top/bottom/wall 2 layers/2 perimeters, 20% fill density
+- `feather`: top/bottom/wall 1 layer/1 perimeter, and 0% fill density
+
+### Filament Profiles/Macros
+Place macros for filament specifics into `settings/filament/<profile>`, for example `sienoc`:
+```
+temperature=195
+first_layer_temperature=210
+```
+
+### Other Profiles
+Place macros to `.../macro/<macro>` general settings and `.../<slicer>/<macro>` for slicer specific settings.
