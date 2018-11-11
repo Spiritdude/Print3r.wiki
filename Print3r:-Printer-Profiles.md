@@ -32,7 +32,7 @@ The most common (slicer-independent) settings are:
 ## Adding New Printer
 
 1) `cd /usr/share/print3r/printer`
-2) `cp default.ini myprinter.ini`
+2) `cp default.ini myprinter.ini` (system-wide) or `cp default.ini ~/.config/print3r/printer/myprinter.ini` (only for you)
 3) edit `myprinter.ini`: set machine width, depth and height, nozzle diameter and filament diameter at least
 4) `print3r --printer=myprinter print ...`
 5) set environment variable `PRINT3R`:
