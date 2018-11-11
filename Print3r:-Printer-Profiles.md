@@ -1,7 +1,7 @@
 
 For each printer you define a profile,  which you reference with `--printer=<name>` when calling `print3r`. There are two **inclusive** ways to define your printer 
 - **slicer-independent** settings (resides `.../printer/<name>`)
-- **slicer-dependent** settings for fine-tuning (`.../<slicer>/<name>` which contains)
+- **slicer-dependent** settings for fine-tuning (`.../slicer/<slicer>/<name>` which contains)
 
 which can reside:
 - `/usr/local/share/print3r` - your system-wide defaults
