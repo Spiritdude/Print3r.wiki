@@ -1,7 +1,7 @@
 
-For each printer you define a profile,  which you reference with `--printer=<name>` when calling `print3r`, 
-- `.../printer/<name>` which contains **slicer-independent** settings
-- `.../<slicer>/<name>` which contains **slicer-dependent** settings for fine-tuning
+For each printer you define a profile,  which you reference with `--printer=<name>` when calling `print3r`. There are two **inclusive** ways to define your printer 
+- **slicer-independent** settings (resides `.../printer/<name>`)
+- **slicer-dependent** settings for fine-tuning (`.../<slicer>/<name>` which contains)
 
 which can reside:
 - `/usr/local/share/print3r` - your system-wide defaults
@@ -43,6 +43,9 @@ The most common (slicer-independent) settings are:
 If you have multiple printers of the same type, but with slight different alterations (e.g. different nozzle size), then `cp myprinter.ini myprinter-1.ini` and `cp myprinter.ini myprinter-2.ini` and edit `myprinter-1.ini` and `myprinter-2.ini`.
 
 Note: don't change `/usr/share/print3r/printer/default.ini` as it will be overwritten when you upgrade `print3r` but rather make a copy as suggested.
+
+### Fine Tuning
+Although Print3r is providing a growing slicer-independent slicing settings, some may be still missing, **then** you can add slicer-dependent settings, for example in `.../slicer/cura/myprinter.ini` to list CuraEngine specifics which are considered only when `cura` is used as slicer.
 
 ## Macros
 
