@@ -50,12 +50,12 @@ Although Print3r is providing a growing slicer-independent slicing settings, som
 ## Macros
 
 Macros or group settings are a list of **slicer-independent settings**, which reside in
-`.../macro/<macro>` or `.../<slicer>/<macro>` and can be reference in command-line as `@<macro>` like
+`.../macro/<macro>` and/or `.../slicer/<slicer>/<macro>` and can be reference in command-line as `@<macro>` like
 ```
-% print3r @filament/prusament @medium @hollow @thin print models/cube.scad
+% print3r @filament/sienoc @medium @hollow @thin print models/cube.scad
 ```
 whereas 
-- `@filament/prusament` is a macro which defines layer 0 and general print temperatures, perhaps even print speed
+- `@filament/sienoc` is a macro which defines layer 0 and general print temperatures, perhaps even print speed
 - `@medium` defines the layer height (or general "print quality")
 - `@hollow` sets infill to 0
 - `@thin` sets wall/perimeters to 1
@@ -73,11 +73,11 @@ whereas
 - `feather`: top/bottom/wall 1 layer/1 perimeter, and 0% fill density
 
 ### Filament Profiles/Macros
-Place macros for filament specifics into `settings/filament/<profile>`, for example `sienoc`:
+Place your personal macros for filament specifics into `~/.config/print3r/macro/filament/<profile>`, or for system-wide usage in `/usr/share/print3r/macro/filament`, e.g. for example `sienoc.ini`:
 ```
 temperature=195
 first_layer_temperature=210
 ```
 
 ### Other Profiles
-Place macros to `.../macro/<macro>` general settings and `.../<slicer>/<macro>` for slicer specific settings.
+Place macros to `.../macro/<macro>` general settings and `.../slicer/<slicer>/<macro>` for slicer specific settings, whereas '...' is `/usr/share/print3r` (system-wide) or `~/.config/print3r/` (personal).
