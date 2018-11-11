@@ -115,26 +115,26 @@ Common settings:
 
 Print3r | Slic3r & Slic3 PE | Cura |
 --- | --- | ---
-`temperature` [C] | `temperature` [C ] | `print_temperature` [C]
-`bed_temperature` [C] | `bed_temperature` [C] | `print_bed_temperature` [C]
-`fill_density` [%] | `fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
-`nozzle_diameter` [mm] | `nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
-`filament_diameter` [mm] | `filament_diameter` [mm] | `material_diameter` [mm]
-`layer_height` [mm] | `layer_height` [mm] | `layer_height` [mm]
-`top_layers` [int] | `top_solid_layers` [int] | `top_layers` [int]
-`bottom_layers` [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
-`top_thickness` [mm] |  - | - 
-`bottom_thickness` [mm] | - | - 
-`perimeters` [int] | `perimeters` [int] | `wall_line_count` [int]
-`wall_thickness` [mm] | - | - 
-`retraction_length` [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
- `first_layer_height` [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
+**`temperature`** [C] | `temperature` [C ] | `print_temperature` [C]
+**`bed_temperature`** [C] | `bed_temperature` [C] | `print_bed_temperature` [C]
+**`fill_density`** [%] | `fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
+**`nozzle_diameter`** [mm] | `nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
+**`filament_diameter`** [mm] | `filament_diameter` [mm] | `material_diameter` [mm]
+**`layer_height`** [mm] | `layer_height` [mm] | `layer_height` [mm]
+**`top_layers`** [int] | `top_solid_layers` [int] | `top_layers` [int]
+**`bottom_layers`** [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
+**`top_thickness`** [mm] |  - | - 
+**`bottom_thickness`** [mm] | - | - 
+**`perimeters`** [int] | `perimeters` [int] | `wall_line_count` [int]
+**`wall_thickness`** [mm] | - | - 
+**`retraction_length`** [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
+**`first_layer_height`** [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
- `first_layer_temperature` [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
- `first_layer_bed_temperature` [C] | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
- `first_layer_speed` [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
-`start_gcode` [gcode] | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
-`end_gcode` [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
+ **`first_layer_temperature`** [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
+ **`first_layer_bed_temperature`** [C] | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
+**`first_layer_speed`** [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
+**`start_gcode`** [gcode] | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
+**`end_gcode`** [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
 n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
 n/a | n/a | `support_type` ['buildplate','everywhere']
 n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shortest','random','sharpest_corner','back'] 1)
