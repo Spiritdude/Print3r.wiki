@@ -4,9 +4,9 @@ For each printer you define a profile,  which you reference with `--printer=<nam
 - `.../<slicer>/<name>` which contains **slicer-dependent** settings for fine-tuning
 
 which can reside:
-- `./settings/` (current directory when calling `print3r`)
-- `~/.config/print3r` or
-- `/usr/local/share/print3r/`
+- `/usr/local/share/print3r` - your system-wide defaults
+- `~/.config/print3r` - your personal individual changes
+- `./settings/` (current directory when calling `print3r`) where you can define experimental changes
 
 The most common (slicer-independent) settings are:
 - `machine_name`: name of machine (e.g. `Prusa i3 MK3 #1`)
@@ -31,7 +31,7 @@ The most common (slicer-independent) settings are:
 
 ## Adding New Printer
 
-1) `cd ~/.config/print3r`
+1) `cd /usr/share/print3r/printer`
 2) `cp default.ini myprinter.ini`
 3) edit `myprinter.ini`: set machine width, depth and height, nozzle diameter and filament diameter at least
 4) `print3r --printer=myprinter print ...`
@@ -39,6 +39,10 @@ The most common (slicer-independent) settings are:
     - bash: `export PRINT3R printer=myprinter`
     - csh: `setenv PRINT3R printer=myprinter`
 6) you may add more settings in the environment variable with ':' as separator
+
+If you have multiple printers of the same type, but with slight different alterations (e.g. different nozzle size), then `cp myprinter.ini myprinter-1.ini` and `cp myprinter.ini myprinter-2.ini` and edit `myprinter-1.ini` and `myprinter-2.ini`.
+
+Note: don't change `/usr/share/print3r/printer/default.ini` as it will be overwritten when you upgrade `print3r` but rather make a copy as suggested.
 
 ## Macros
 
