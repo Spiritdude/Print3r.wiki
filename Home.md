@@ -141,7 +141,7 @@ n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shorte
 
 1) Slic3r's Z seam alignment 'random' is truly random along the perimeter, whereas CuraEngine's 'random' alignment seeks a random corner if possible.
 
-Note: CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage.
+Note: CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage; where `print3r` tries to provide a consistent interface while being slicer-independent with the possibility to set slicer specific settings if needed.
 
 ## Gcode Console (gconsole)
 
