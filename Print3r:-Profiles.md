@@ -24,7 +24,7 @@ The most common (slicer-independent) settings are:
 - `wall_thickness`: thickness of walls [mm]
 - `top_layers`: amount of top layers [int] (e.g. `2`) or
 - `top_thickness`: top thickness [mm]
-- `bottom_layers`: amount of bottom layers [int] (e.g. 2) or
+- `bottom_layers`: amount of bottom layers [int] (e.g. `2`) or
 - `bottom_thickness`: bottom thickness [mm] 
 - `start_gcode`: Gcode to execute at start of print (Note: slicers sometimes preheat nozzle/bed first and then execute this code)
 - `end_gcode`: Gcode to execute at end of print
