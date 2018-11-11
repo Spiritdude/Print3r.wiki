@@ -82,4 +82,8 @@ first_layer_temperature=210
 ```
 
 # Other Profiles
-Place macros to `.../macro/<macro>` slicer-independent settings and `.../slicer/<slicer>/<macro>` for slicer-specific settings, whereas '...' is `/usr/share/print3r` (system-wide) or `~/.config/print3r/` (personal).
+Place macros to 
+- `.../macro/<macro>` slicer-independent settings and 
+- `.../slicer/<slicer>/<macro>` for slicer-specific settings, 
+
+whereas '...' is `/usr/share/print3r` (system-wide) or `~/.config/print3r/` (personal).
