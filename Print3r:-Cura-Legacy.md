@@ -11,3 +11,93 @@
 
 ## Usage
 Use CuraEngine Legacy with `--slicer=cura-legacy`.
+
+## Slicer Specific Settings
+
+- nozzleSize
+- layerThickness
+- initialLayerThickness
+- filamentDiameter
+- filamentFlow
+- layer0extrusionWidth
+- extrusionWidth
+- insetCount
+- downSkinCount
+- upSkinCount
+- skirtDistance
+- skirtLineCount
+- skirtMinLength
+
+### Retraction settings
+- retractionAmount
+- retractionAmountPrime
+- retractionAmountExtruderSwitch
+- retractionSpeed
+- retractionMinimalDistance
+- minimalExtrusionBeforeRetraction
+- retractionZHop
+
+- enableCombing
+- enableOozeShield
+- wipeTowerSize
+- multiVolumeOverlap
+
+- initialSpeedupLayers
+- initialLayerSpeed
+- printSpeed
+- inset0Speed
+- insetXSpeed
+- moveSpeed
+- fanFullOnLayerNr
+
+### Infill settings
+- sparseInfillLineDistance
+- infillOverlap
+- infillSpeed
+- infillPattern
+- skinSpeed
+- perimeterBeforeInfill
+
+### Support material
+- supportType
+- supportAngle
+- supportEverywhere
+- supportLineDistance
+- supportXYDistance
+- supportZDistance
+- supportExtruder
+
+### Cool settings
+- minimalLayerTime
+- minimalFeedrate
+- coolHeadLift
+- fanSpeedMin
+- fanSpeedMax
+
+### Raft settings
+- raftMargin
+- raftLineSpacing
+- raftBaseThickness
+- raftBaseLinewidth
+- raftBaseSpeed
+- raftInterfaceThickness
+- raftInterfaceLinewidth
+- raftInterfaceLineSpacing
+- raftFanSpeed
+- raftSurfaceThickness
+- raftSurfaceLinewidth
+- raftSurfaceLineSpacing
+- raftSurfaceLayers
+- raftSurfaceSpeed
+- raftAirGap
+- raftAirGapLayer0
+
+- matrix
+- objectPosition;
+- objectSink
+- autoCenter
+
+- fixHorrible
+- spiralizeMode
+- simpleMode
+- gcodeFlavor
