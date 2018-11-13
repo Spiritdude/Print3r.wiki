@@ -93,7 +93,7 @@ Use CuraEngine Legacy with `--slicer=cura-legacy`.
 - raftAirGapLayer0
 
 - matrix
-- objectPosition;
+- objectPosition
 - objectSink
 - autoCenter
 
