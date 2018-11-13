@@ -35,7 +35,7 @@ So, your Start Gcode only takes effect when the bed and nozzle has heated up in 
 
 ### Infill vs Infill Line Distance
 
-By default the infill density aka `infill_spars_density` [%] isn't available directly instead the `infill_line_distance` is the low-level setting with this relation as stated in `fdmprinter.def.json`, rewritten in pseudo code for readability:
+~~By default the infill density aka `infill_spars_density` [%] isn't available directly instead~~ (fixed since 0.1.0) the `infill_line_distance` is the low-level setting with this relation as stated in `fdmprinter.def.json`, rewritten in pseudo code for readability:
 ```
 infill_line_distance = infill_sparse_density == 0 ? 0 :
    (infill_line_width * 100) / infill_sparse_density * 
@@ -57,3 +57,6 @@ For **0.4mm nozzle** printing a **0.4mm line width** in general:
 infill_line_distance = (0.4 * 100) / infill_sparse_density * 2
 ```
 so for 20% infill you get `infill_line_distance` = 4mm if `infill_pattern` = `grid`
+
+Since 0.1.0 Print3r calculates that internally from `fill_density` [%], so you no longer require to calculate that.
+
