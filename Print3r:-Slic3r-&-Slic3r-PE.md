@@ -24,3 +24,11 @@ The Start Gcode (`start_gcode`) is executed at first before bed and nozzle is he
 <START GCODE>
 ... ; Gcode created by slic3r / slic3r-pe
 ```
+
+## Slicer Specific Settings
+
+### Slic3r
+See [slic3r/base.ini](https://github.com/Spiritdude/Print3r/blob/master/settings/slicer/slic3r/base.ini)
+
+### Slic3r PE
+See [slice3r-pe/base.ini](https://github.com/Spiritdude/Print3r/blob/master/settings/slicer/slic3r-pe/base.ini)
