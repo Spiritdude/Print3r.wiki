@@ -33,6 +33,10 @@ M109 S200 ; heat up nozzle and wait until temperature is reached
 ```
 So, your Start Gcode only takes effect when the bed and nozzle has heated up in sequence (not in parallel), which can be several minutes - that time is wasted essentially as you could use that time to home and reposition head for printing.
 
+## Slicer Specific Settings
+
+See [cura/base.ini](https://github.com/Spiritdude/Print3r/blob/master/settings/slicer/cura/base.ini) 
+
 ### Infill vs Infill Line Distance
 
 ~~By default the infill density aka `infill_spars_density` [%] isn't available directly instead~~ (fixed since 0.1.0) the `infill_line_distance` is the low-level setting with this relation as stated in `fdmprinter.def.json`, rewritten in pseudo code for readability:
