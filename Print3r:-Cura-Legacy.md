@@ -92,6 +92,7 @@ Use CuraEngine Legacy with `--slicer=cura-legacy`.
 - raftAirGap
 - raftAirGapLayer0
 
+### Misc
 - matrix
 - objectPosition
 - objectSink
