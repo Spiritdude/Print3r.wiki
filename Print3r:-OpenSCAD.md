@@ -4,7 +4,7 @@
 
 
 ## OpenSCAD Files
-Print3r automatically converts `.scad` files into `.stl` to process further:
+**Print3r** automatically converts `.scad` files into `.stl` to process further:
 ```
 % print3r print cube.scad
 % print3r preview cube.scad
