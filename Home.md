@@ -126,13 +126,29 @@ Print3r | Slic3r & Slic3 PE | Cura |
 **`perimeters`** [int] | `perimeters` [int] | `wall_line_count` [int]
 **`wall_thickness`** [mm] | - | - 
 **`retraction_length`** [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
+**First Layer**
 **`first_layer_height`** [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
  n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
  **`first_layer_temperature`** [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
  **`first_layer_bed_temperature`** [C] | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
-**`first_layer_speed`** [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
+**Start & End Gcode**
 **`start_gcode`** [gcode] | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
 **`end_gcode`** [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
+**Speed** 
+**`print_speed`** [mm/s] | `max_print_speed` & `min_print_speed` [mm/s] | `speed_print` [mm/s] 
+**`first_layer_speed`** [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
+**`travel_speed`** [mm/s] | `travel_speed` [mm/s] | `speed_travel` [mm/s] 
+**`perimeter_speed`** [mm/s] | `perimeter_speed` [mm/s] | `speed_wall` [mm/s]
+**`small_perimeter_speed`** [mm/s] | `small_perimeter_speed` [mm/s] | n/a
+**`infill_speed`** [mm/s] | `infill_speed` [mm/s] | `speed_infill` [mm/s]
+n/a | `solid_infill_speed` [mm/s] | n/a
+**`bridge_speed`** [mm/s] | `bridge_speed` [mm/s] | `bridge_wall_speed` [mm/s]
+**`retract_speed`** [mm/s] | `retract_speed` [mm/s] | `retraction_speed` [mm/s]
+**Misc** (coming soon)
+n/a | `support_material_speed` [mm/s] | `speed_support` + `speed_support_[bottom,infill,roof]` [mm/s]
+n/a | `support_material_interface_speed` [mm/s] | `speed_support_interface` [mm/s]
+n/a | `bottom_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
+n/a | `top_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
 n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
 n/a | n/a | `support_type` ['buildplate','everywhere']
 n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shortest','random','sharpest_corner','back'] 1)
