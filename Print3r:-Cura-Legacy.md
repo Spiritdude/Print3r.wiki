@@ -40,6 +40,8 @@ Use CuraEngine Legacy with `--slicer=cura-legacy`.
 - enableOozeShield
 - wipeTowerSize
 - multiVolumeOverlap
+
+### Speed
 - initialSpeedupLayers
 - initialLayerSpeed
 - printSpeed
