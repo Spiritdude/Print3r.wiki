@@ -121,6 +121,12 @@ Following slicers are supported via `--slicer=<slicer>`:
 ## Render
 `render` command converts, slices and renders the resulting Gcode into a PNG image, best set `--output=test.png` to define the filename.
 
+## Gcode
+`gcode` command allows to send Gcode in the command line directly:
+```
+% print3r gcode 'G28 X Y'
+% print3r gcode 'G28 Z'
+```
 
 ## Gcode Console (gconsole)
 `gconsole` command launches an interactive console to send Gcode and custom commands to USB connected printer:
