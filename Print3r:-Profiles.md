@@ -87,3 +87,54 @@ Place macros to
 - `.../slicer/<slicer>/<macro>` for slicer-specific settings, 
 
 whereas '...' is `/usr/share/print3r` (system-wide) or `~/.config/print3r/` (personal).
+
+## Slicer-independent vs Slice-specific Settings
+
+Common settings:
+
+Print3r | Slic3r & Slic3 PE | Cura |
+--- | --- | ---
+**`temperature`** [C] | `temperature` [C ] | `print_temperature` [C]
+**`bed_temperature`** [C] | `bed_temperature` [C] | `print_bed_temperature` [C]
+**`fill_density`** [%] | `fill_density` [%] | `infill_line_distance` [mm] (must be calculated)
+**`nozzle_diameter`** [mm] | `nozzle_diameter` [mm] | `machine_nozzle_size` [mm]
+**`filament_diameter`** [mm] | `filament_diameter` [mm] | `material_diameter` [mm]
+**`layer_height`** [mm] | `layer_height` [mm] | `layer_height` [mm]
+**`top_layers`** [int] | `top_solid_layers` [int] | `top_layers` [int]
+**`bottom_layers`** [int] | `bottom_solid_layers` [int] | `bottom_layers` [int] 
+**`top_thickness`** [mm] |  - | - 
+**`bottom_thickness`** [mm] | - | - 
+**`perimeters`** [int] | `perimeters` [int] | `wall_line_count` [int]
+**`wall_thickness`** [mm] | - | - 
+**`retraction_length`** [mm] | `retraction_length` [mm] | `retraction_amount` [mm]
+**First Layer**
+**`first_layer_height`** [mm] | `first_layer_height` [mm] | `layer_height_0` [mm]
+ n/a | `first_layer_extrusion_width` [%]  | `material_flow_layer_0` [%]
+ **`first_layer_temperature`** [C] | `first_layer_temperature` [C] | `material_print_temperature_layer_0` [C]
+ **`first_layer_bed_temperature`** [C] | `first_layer_bed_temperature` [C] | `material_bed_temperature_layer_0` [C]
+**Start & End Gcode**
+**`start_gcode`** [gcode] | `start_gcode` [gcode] | `machine_start_gcode` [gcode]
+**`end_gcode`** [gcode] | `end_gcode` [gcode] | `machine_end_gcode` [gcode]
+**Speed** 
+**`print_speed`** [mm/s] | `max_print_speed` & `min_print_speed` [mm/s] | `speed_print` [mm/s] 
+**`first_layer_speed`** [mm/s] | `first_layer_speed` [mm/s] | `print_speed_layer_0` [mm/s]
+**`travel_speed`** [mm/s] | `travel_speed` [mm/s] | `speed_travel` [mm/s] 
+**`perimeter_speed`** [mm/s] | `perimeter_speed` [mm/s] | `speed_wall` [mm/s]
+**`small_perimeter_speed`** [mm/s] | `small_perimeter_speed` [mm/s] | n/a
+**`infill_speed`** [mm/s] | `infill_speed` [mm/s] | `speed_infill` [mm/s]
+n/a | `solid_infill_speed` [mm/s] | n/a
+**`bridge_speed`** [mm/s] | `bridge_speed` [mm/s] | `bridge_wall_speed` [mm/s]
+**`retract_speed`** [mm/s] | `retract_speed` [mm/s] | `retraction_speed` [mm/s]
+**Misc** (coming soon)
+n/a | `support_material_speed` [mm/s] | `speed_support` + `speed_support_[bottom,infill,roof]` [mm/s]
+n/a | `support_material_interface_speed` [mm/s] | `speed_support_interface` [mm/s]
+n/a | `bottom_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
+n/a | `top_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
+n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
+n/a | n/a | `support_type` ['buildplate','everywhere']
+n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shortest','random','sharpest_corner','back'] 1)
+
+1) Slic3r's Z seam alignment 'random' is truly random along the perimeter, whereas CuraEngine's 'random' alignment seeks a random corner if possible.
+
+Note: CuraEngine provides many ways to define a certain setting, but it's largely inconsistent in its command-line usage; where `print3r` tries to provide a consistent interface while being slicer-independent with the possibility to set slicer specific settings if needed.
+
