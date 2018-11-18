@@ -1,4 +1,3 @@
-# Printer Profiles
 For each printer you define a profile,  which you reference with `--printer=<name>` when calling `print3r`. 
 
 There are two **inclusive** ways to define your printer 
