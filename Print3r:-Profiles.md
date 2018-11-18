@@ -88,7 +88,7 @@ Place macros to
 
 whereas '...' is `/usr/share/print3r` (system-wide) or `~/.config/print3r/` (personal).
 
-## Slicer-independent vs Slice-specific Settings
+# Slicer-independent vs Slice-specific Settings
 
 Common settings:
 
