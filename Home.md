@@ -119,6 +119,13 @@ Following slicers are supported via `--slicer=<slicer>`:
 
 #### Multiply Part
 - `--multiply-part=<n>`  multiply part(s)
+```
+% print3r --multiply-part=2 cube.stl
+% print3r --multiply-part=2 cube.stl dodecahedron.stl
+% print3r --multiply-part=2 cube.scad pyramid.stl
+```
+each part is multiplied, `--multiply-part=1` is redundant.
+
 #### Scale
 - `--scale=<x>,<y>,<z>`     scale part x,y,z (absolute if 'mm' is appended)
 - `--scale=<f>`             scale part f,f,f
