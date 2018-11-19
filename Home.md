@@ -112,6 +112,52 @@ Following slicers are supported via `--slicer=<slicer>`:
 ## Print 
 `print` command converts, slices and sends the resulting Gcode to the USB port of your choice.
 
+### Part Preprocessing
+#### Placement
+- `--random-placement`   place print randomly on the bed
+- `--auto-center`        place print in the center
+
+#### Multiply Part
+- `--multiply-part=<n>`  multiply part(s)
+#### Scale
+- `--scale=<x>,<y>,<z>`     scale part x,y,z (absolute if 'mm' is appended)
+- `--scale=<f>`             scale part f,f,f
+
+whereas each value can be:
+- <float> = multiplier, special case 0 = scale proportionally 
+- <float>**%** = multiplier in percent
+- <float>**mm** = force to _x_mm absolute length and scale all axis set to 0 proportionally
+
+```
+% print3r --scale=2 cube.scad
+% print3r --scale=200% cube.stl
+% print3r --scale=2,1,0.5 cube.stl
+% print3r --scale=20mm,0,0 box.stl
+% print3r --scale=20mm,2,1 box.stl
+% print3r --scale=300mm,30%,1 box.stl
+```
+
+#### Rotate
+- `--rotate=<x>,<y>,<z>` rotate x,y,z where is each angle 0 .. 360 deg
+```
+% print3r --rotate=90,0,0 toy.scad
+% print3r --rotate=90,0,0 toy.stl
+```
+
+### Translate
+- `--translate=<x>,<y>,<z>` translate x,y,z whereas each value in [mm], disables `--auto-center` and `--random-placement`.
+```
+% print3r --translate=-40,20,0 cube.stl
+```
+
+### Mirror
+- `--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror)
+```
+% print3r --mirror=1,0,0 toy.stl
+% print3r --mirror=0,1,0 mount.stl
+% print3r --scale=1,-1,1 mount.stl 
+```
+
 ## Slice
 `slice` command converts and slices the model to Gcode file, best set `--output=file.gcode` to define the filename.
 
