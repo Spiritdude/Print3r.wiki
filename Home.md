@@ -223,7 +223,6 @@ conf: device /dev/ttyUSB0, connected
   - `bed <temp>` set bed temperature
   - `off` turn everything off (motors, nozzle, bed)
 
-### Examples
 ```
 > homex
 send <G28 X>
