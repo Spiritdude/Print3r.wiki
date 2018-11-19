@@ -167,12 +167,31 @@ whereas each value can be:
 
 ## Slice
 `slice` command converts and slices the model to Gcode file, best set `--output=file.gcode` to define the filename.
+```
+% print3r slice cube.scad
+% print3r slice cube.stl
+% print3r --output=cube.gcode cube.scad
+% print3r --slicer=cura --output=cube.gcode cube.scad
+% print3r --slicer=slic3r-pe --output=cube2.gcode cube.scad
+```
 
 ## Preview
 `preview` command converts, slices and display the resulting Gcode with `yagv` Gcode viewer.
+```
+% print3r preview cube.scad
+% print3r --slicer=cura preview cube.scad
+% print3r --slicer=cura --printer=prusa-i3 preview cube.scad
+% print3r --slicer=slic3r-pe --printer=ashtar-k-1 preview cube.stl pyramid.stl
+```
 
 ## Render
 `render` command converts, slices and renders the resulting Gcode into a PNG image, best set `--output=test.png` to define the filename.
+```
+% print3r render cube.scad
+% print3r --slicer=cura render cube.scad
+% print3r --slicer=cura --printer=prusa-i3 render cube.scad
+% print3r --slicer=slic3r-pe --printer=ashtar-k-1 --output=set.png render cube.stl pyramid.stl
+```
 
 ## Gcode
 `gcode` command allows to send Gcode in the command line directly:
