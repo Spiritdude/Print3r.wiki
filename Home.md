@@ -188,10 +188,11 @@ whereas each value can be:
 `render` command converts, slices and renders the resulting Gcode into a PNG image, best set `--output=test.png` to define the filename.
 ```
 % print3r render cube.scad
-% print3r --slicer=cura render cube.scad
+% print3r --slicer=cura render 3DBenchy.stl
 % print3r --slicer=cura --printer=prusa-i3 render cube.scad
 % print3r --slicer=slic3r-pe --printer=ashtar-k-1 --output=set.png render cube.stl pyramid.stl
 ```
+![](https://raw.githubusercontent.com/Spiritdude/Print3r/master/examples/benchy.png)
 
 ## Gcode
 `gcode` command allows to send Gcode in the command line directly:
