@@ -124,9 +124,9 @@ Following slicers are supported via `--slicer=<slicer>`:
 - `--scale=<f>`             scale part f,f,f
 
 whereas each value can be:
-- <float> = multiplier, special case 0 = scale proportionally 
-- <float>**%** = multiplier in percent
-- <float>**mm** = force to _x_mm absolute length and scale all axis set to 0 proportionally
+- `<float>` = multiplier, special case 0 = scale proportionally 
+- `<float>`**%** = multiplier in percent
+- `<float>`**mm** = force to _x_mm absolute length and scale all axis set to 0 proportionally
 
 ```
 % print3r --scale=2 cube.scad
