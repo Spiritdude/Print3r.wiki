@@ -128,8 +128,9 @@ All part-preprocessing operations can be used in combination of `print`, `slice`
 - `--random-placement`   place print randomly on the bed to evenly use the entire bed
 - `--auto-center`        place print in the center (default)
 ```
-% print3r cube.scad`
-% print3r --random-placement cube.stl
+% print3r print cube.scad
+% print3r --auto-center print cube.scad
+% print3r --random-placement print cube.stl
 ```
 
 #### Multiply Part
