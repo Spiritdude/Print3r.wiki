@@ -134,7 +134,7 @@ All part-preprocessing operations can be used in combination of `print`, `slice`
 ```
 
 #### Multiply Part
-- `--multiply-part=<n>`  multiply part(s)
+`--multiply-part=<n>`  multiply part(s)
 ```
 % print3r --multiply-part=2 print cube.stl
 % print3r --multiply-part=2 print cube.stl dodecahedron.stl
@@ -161,20 +161,20 @@ whereas each value can be:
 ```
 
 #### Rotate
-- `--rotate=<x>,<y>,<z>` rotate x,y,z where is each angle 0 .. 360 deg
+`--rotate=<x>,<y>,<z>` rotate x,y,z where is each angle 0 .. 360 deg
 ```
 % print3r --rotate=90,0,0 preview toy.scad
 % print3r --rotate=90,0,0 print toy.stl
 ```
 
 ### Translate
-- `--translate=<x>,<y>,<z>` translate x,y,z whereas each value in [mm], disables `--auto-center` and `--random-placement`.
+`--translate=<x>,<y>,<z>` translate x,y,z whereas each value in [mm], disables `--auto-center` and `--random-placement`.
 ```
 % print3r --translate=-40,20,0 print cube.stl
 ```
 
 ### Mirror
-- `--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror), the same can be achieved with `--scale=` by using -1 (mirror) and 1 keep:
+`--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror), the same can be achieved with `--scale=` by using -1 (mirror) and 1 keep:
 ```
 % print3r --mirror=1,0,0 print toy.stl
 % print3r --mirror=0,1,0 print mount.stl
