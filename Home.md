@@ -174,7 +174,7 @@ whereas each value can be:
 ```
 
 ### Mirror
-`--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror), the same can be achieved with `--scale=` by using -1 (mirror) and 1 keep:
+`--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror), the same can be achieved with `--scale=` by using -1 (mirror) and 1 (keep):
 ```
 % print3r --mirror=1,0,0 print toy.stl
 % print3r --mirror=0,1,0 print mount.stl
