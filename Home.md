@@ -1,3 +1,6 @@
+# Print3r Manual
+This is the main manual, see also on right-hand side for some additional more in-depth topics of `print3r`.
+
 ## Usage
 
 ```
@@ -111,18 +114,30 @@ Following slicers are supported via `--slicer=<slicer>`:
 
 ## Print 
 `print` command converts, slices and sends the resulting Gcode to the USB port of your choice.
+```
+% print3r print cube.scad
+% print3r --scad print 'cube(20)'
+% print3r print cube.stl pyramid.obj
+% print3r print cube.gcode
+```
 
 ### Part Preprocessing
+All part-preprocessing operations can be used in combination of `print`, `slice`, `preview` and `render` command:
+
 #### Placement
-- `--random-placement`   place print randomly on the bed
-- `--auto-center`        place print in the center
+- `--random-placement`   place print randomly on the bed to evenly use the entire bed
+- `--auto-center`        place print in the center (default)
+```
+% print3r cube.scad`
+% print3r --random-placement cube.stl
+```
 
 #### Multiply Part
 - `--multiply-part=<n>`  multiply part(s)
 ```
-% print3r --multiply-part=2 cube.stl
-% print3r --multiply-part=2 cube.stl dodecahedron.stl
-% print3r --multiply-part=2 cube.scad pyramid.stl
+% print3r --multiply-part=2 print cube.stl
+% print3r --multiply-part=2 print cube.stl dodecahedron.stl
+% print3r --multiply-part=2 preview cube.scad pyramid.stl
 ```
 each part is multiplied, `--multiply-part=1` is redundant.
 
@@ -136,33 +151,33 @@ whereas each value can be:
 - `<float>`**mm** = force to _x_ mm absolute length and scale all axis set to 0 proportionally
 
 ```
-% print3r --scale=2 cube.scad
-% print3r --scale=200% cube.stl
-% print3r --scale=2,1,0.5 cube.stl
-% print3r --scale=20mm,0,0 box.stl
-% print3r --scale=20mm,2,1 box.stl
-% print3r --scale=300mm,30%,1 box.stl
+% print3r --scale=2 preview cube.scad
+% print3r --scale=200% print cube.stl
+% print3r --scale=2,1,0.5 print cube.stl
+% print3r --scale=20mm,0,0 print box.stl
+% print3r --scale=20mm,2,1 print box.stl
+% print3r --scale=300mm,30%,1 print box.stl
 ```
 
 #### Rotate
 - `--rotate=<x>,<y>,<z>` rotate x,y,z where is each angle 0 .. 360 deg
 ```
-% print3r --rotate=90,0,0 toy.scad
-% print3r --rotate=90,0,0 toy.stl
+% print3r --rotate=90,0,0 preview toy.scad
+% print3r --rotate=90,0,0 print toy.stl
 ```
 
 ### Translate
 - `--translate=<x>,<y>,<z>` translate x,y,z whereas each value in [mm], disables `--auto-center` and `--random-placement`.
 ```
-% print3r --translate=-40,20,0 cube.stl
+% print3r --translate=-40,20,0 print cube.stl
 ```
 
 ### Mirror
-- `--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror)
+- `--mirror=<x>,<y>,<z>`    mirror x,y,z (0=keep, 1=mirror), the same can be achieved with `--scale=` by using -1 (mirror) and 1 keep:
 ```
-% print3r --mirror=1,0,0 toy.stl
-% print3r --mirror=0,1,0 mount.stl
-% print3r --scale=1,-1,1 mount.stl 
+% print3r --mirror=1,0,0 print toy.stl
+% print3r --mirror=0,1,0 print mount.stl
+% print3r --scale=1,-1,1 print mount.stl 
 ```
 
 ## Slice
