@@ -10,9 +10,10 @@ print3r --scad @hollow print 'cube(20)'
 ```
 optionally use `--random-placement` to place it randomly on the build plate.
 
-## Rectraction Settings
+## Simple Rectraction Length Calibration
 This way you easily and fast find your retraction length, change the value from `4` to something else:
 ```
-print3r --random-placement --scad --multiply-part=2 --retraction-length=4 print "cylinder(d1=3,d2=0,h=10)"
+print3r --random-placement --scad --multiply-part=2 --retraction-length=4 \
+   print "cylinder(d1=3,d2=0,h=10)"
 ```
 which prints two cones, easiest and least material usage retraction calibration.
