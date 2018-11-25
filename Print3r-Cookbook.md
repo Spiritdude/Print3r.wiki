@@ -8,6 +8,7 @@ and to save filament, print it with `--fill-density=0` or use `@hollow`:
 ```
 print3r --scad @hollow print 'cube(20)'
 ```
+optionally use `--random-placement` to place it randomly on the build plate.
 
 ## Rectraction Settings
 This way you easily and fast find your retraction length:
