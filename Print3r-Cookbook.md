@@ -17,3 +17,9 @@ print3r --random-placement --scad --multiply-part=2 --retraction-length=4 \
    print "cylinder(d1=3,d2=0,h=10)"
 ```
 which prints two cones, easiest and least material usage retraction calibration.
+
+## Scale Part to 30mm Height
+```
+print3r --scale=0,0,30mm 3DBenchy.stl
+```
+X and Y are scaled proportionally so 30mm Height (Z) is reached.
