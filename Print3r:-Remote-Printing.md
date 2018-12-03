@@ -9,7 +9,10 @@ print3r client
 ```
 if you have multiple printers connected, use `--device=/dev/ttyUSB1` etc to launch for each printer this client process. By default the process runs in the foreground, use `&` to launch as background process.
 
-**IMPORTANT**: by default there is **no authentication** required to connect and control your 3D printer(s) once `print3r client` is running. It is up to **you to secure your local network**, e.g. to put up firewall and secure the connnections. By default port 3380 is used for `/dev/ttyUSB0`, and `/dev/ttyUSB1` maps to port 3381 and so forth.
+**IMPORTANT**: 
+- by default there is **no authentication** required to connect and control your 3D printer(s) once `print3r client` is running
+- it is up to **you to secure your local network**, e.g. to put up firewall and secure the connnections 
+- by default port 3380 is used for `/dev/ttyUSB0`, and port 3381 for `/dev/ttyUSB1` and so forth
 
 ### ESP3D (ESP8266/ESP32) Enhanced 3D Printer
 You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-github/ESP3D), and connect it to the 3D printer controller board; once running configure through the web GUI the **Data Port:** `3380`. 
