@@ -1,0 +1,25 @@
+Since Version 0.2.x `print3r` support remote printing, with following requirements:
+- 3D printer must be connected with common baudrate like 9600, 19200, 38400, 57600, **115200** (but not 250000), 230400, etc
+
+## Client 
+### USB Connected 3D Printer
+In order to make an USB connected 3D printer available on the local network:
+```
+print3r client
+```
+if you have multiple printers connected, use `--device=/dev/ttyUSB1` etc to launch for each printer this client process. By default the process runs in the foreground, use `&` to launch as background process.
+
+**IMPORTANT**: by default there is **no authentication** required to connect and control your 3D printer(s) once `print3r client` is running. It is up to **you to secure your local network**, e.g. to put up firewall and secure the connnections. By default port 3380 is used for `/dev/ttyUSB0`, and `/dev/ttyUSB1` maps to port 3381 and so forth.
+
+### ESP3D (ESP8266/ESP32) Enhanced 3D Printer
+You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-github/ESP3D), and connect it to the 3D printer controller board; once running configure through the web GUI the **Data Port:** `3380`. 
+
+**Note:** This option is untested for now.
+
+## Host
+To connect to the remote client, use `--device=tcp:<remote-ip>`, if you have multiple printers connected to the client, add `:<n>` like `:0` (default) or `<remote-ip>:1`, this number corresponds with `/dev/ttyUSB<n>` on the client-side.
+```
+print3r --device=tcp:192.168.0.16 --printer=prusa-i3 print 3DBenchy.stl
+print3r --device=tcp:192.168.0.16:1 --printer=ender3 print 3DBenchy.stl
+```
+
