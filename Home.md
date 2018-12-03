@@ -14,6 +14,7 @@ commands:
 - `render`: render image of print
 - `gcode`: send Gcode from command-line
 - `gconsole`: start Gcode console to interactively send commands
+- `client`: enable connected printer to print from other hosts
 
 ### Print (Convert & Slice & Print)
 ```
@@ -51,7 +52,7 @@ Render the Gcode into an image:
 ## Usage Overview
 
 ```
-Print3r (print3r) 0.1.6 USAGE: [<options>] <cmd> <file1> [<...>]
+Print3r (print3r) 0.2.0 USAGE: [<options>] <cmd> <file1> [<...>]
 
    options:
       --verbose or -v or -vv  increase verbosity
@@ -74,7 +75,7 @@ Print3r (print3r) 0.1.6 USAGE: [<options>] <cmd> <file1> [<...>]
          --rotate=<x>,<y>,<z>    rotate x,y,z
          --translate=<x>,<y>,<z> translate x,y,z
          --mirror=<x>,<y>,<z>    mirror x,y,z (0=keep, 1=mirror)
-       --<key>=<value>        include any valid slicer option (e.g. slic3r --help)
+      --<key>=<value>         include any valid slicer option (e.g. slic3r --help)
 
    commands:
       print <file> [...]      print (convert & slice & print) part(s) (.scad, .stl, .obj, .gcode)
@@ -83,22 +84,24 @@ Print3r (print3r) 0.1.6 USAGE: [<options>] <cmd> <file1> [<...>]
       render <file> [...]     render an image (use '--output=sample.png' or so)
       gcode <code1> [...]     send gcode lines
       gconsole                start gcode console
+      client                  map USB connected printer to network (per device)
       help
 
    examples:
       export PRINT3R "printer=my_printer" --OR-- setenv PRINT3R "printer=my_printer"
-      print3r slice cube.stl  
+      print3r slice cube.stl
       print3r --layer-height=0.2 --output=test.gcode slice cube.stl
       print3r --printer=ender3 --device=/dev/ttyUSB1 print test.gcode
       print3r --printer=corexy --device=/dev/ttyUSB2 --nozzle-diameter=0.5 --layer-height=0.4 --fill-density=0 print cube.stl
-      print3r print cube.scad 
+      print3r --printer=ender3 --device=tcp:192.168.0.2 --nozzle-diameter=0.5 --layer-height=0.4 --fill-density=0 print cube.stl
+      print3r print cube.scad
       print3r --scad print "cube(20)"
       print3r gcode 'G28 X Y' 'G1 X60' 'G28 Z'
       print3r gconsole
       == Print3r: Gcode Console (gconsole) - use CTRL-C or 'exit' or 'quit' to exit
          for valid Gcode see https://reprap.org/wiki/G-code
          conf: device /dev/ttyUSB0, connected
-      > M115                        
+      > M115
       ...
 
 ```
