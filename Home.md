@@ -14,7 +14,7 @@ commands:
 - `render`: render image of print
 - `gcode`: send Gcode from command-line
 - `gconsole`: start Gcode console to interactively send commands
-- `client`: enable connected printer to print from other hosts
+- `client`: enable remote printing
 
 ### Print (Convert & Slice & Print)
 ```
