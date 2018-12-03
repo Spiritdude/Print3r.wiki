@@ -1,5 +1,5 @@
 Since **Version 0.2.x** (unpublished for now) `print3r` supports "Remote Printing", with following requirements:
-- 3D printer must be connected with common baudrate like 9600, 19200, 38400, 57600, **115200** (but not 250000), 230400, etc
+- 3D printer, regarless if via USB or ESP3D, **must be connected with common baudrate** like 9600, 19200, 38400, 57600, **115200** (but not 250000), 230400, etc
 
 ## Client Side
 ### USB Connected 3D Printer
