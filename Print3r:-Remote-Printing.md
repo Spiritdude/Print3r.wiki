@@ -1,5 +1,4 @@
-Since **Version 0.2.0** `print3r` supports **remote printing**, with following requirements:
-- 3D printer, regarless if via USB or ESP3D, **must be connected with common baudrate** like 9600, 19200, 38400, 57600, **115200** (but not 250000), 230400, etc
+Since **Version 0.2.0** `print3r` supports **remote printing**:
 
 ## Client Side
 ### USB Connected 3D Printer
@@ -9,6 +8,12 @@ print3r client
 ```
 if you have multiple printers connected, use `--device=/dev/ttyUSB1` etc to launch for each printer this client process. By default the process runs in the foreground, use `&` to launch as background process.
 
+Further, the printer must be connected with **common baudrate** like 9600, 19200, 38400, 57600, **115200** (default), 230400, etc but not 250000. You can define with the baudrate with `--baudrate=...` or via printer profile.
+```
+print3r --device=/dev/ttyUSB1 --baudrate=230400 client
+print3r --device=/dev/ttyUSB2 client
+```
+
 **IMPORTANT**: 
 - by default there is **no authentication** required to connect and control your 3D printer(s) once `print3r client` is running
 - it is up to **you to secure your local network**, e.g. to put up firewall and secure the connnections 
@@ -16,6 +21,8 @@ if you have multiple printers connected, use `--device=/dev/ttyUSB1` etc to laun
 
 ### ESP3D (ESP8266/ESP32) Enhanced 3D Printer
 You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-github/ESP3D), and connect it to the 3D printer controller board; once running configure through the web GUI the **Data Port:** `3380`. 
+
+In the printer profile and/or if you set with `--baudrate=...` when using `printe3r` choose the same baudrate as defined in the ESP3D settings.
 
 **Note:** This option is untested for now.
 
