@@ -7,12 +7,12 @@ In order to make an USB connected 3D printer available on the local network:
 print3r client
 ```
 if you have multiple printers connected, use `--device=/dev/ttyUSB1` etc to launch for each printer this client process. By default the process runs in the foreground, use `&` to launch as background process.
-
-Further, the printer must be connected with **common baudrate** like 9600, 19200, 38400, 57600, **115200** (default), 230400, etc but not 250000. You can define with the baudrate with `--baudrate=...` or via printer profile.
 ```
-print3r --device=/dev/ttyUSB1 --baudrate=230400 client
-print3r --device=/dev/ttyUSB2 client
+print3r client &
+print3r --device=/dev/ttyUSB1 --baudrate=230400 client &
+print3r --device=/dev/ttyUSB2 client &
 ```
+Further, the printer must be connected with **common baudrate** like 9600, 19200, 38400, 57600, **115200** (default), 230400, etc but **not 250000** (default in Marlin).
 
 **IMPORTANT**: 
 - by default there is **no authentication** required to connect and control your 3D printer(s) once `print3r client` is running
