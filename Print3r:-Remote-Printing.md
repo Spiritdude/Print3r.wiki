@@ -24,7 +24,7 @@ You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-
 
 In the printer profile, and/or if you set with `--baudrate=...` when using `print3r`, choose the same baudrate as defined in the ESP3D settings.
 
-**Note:** ESP3D approach hasn't been tested yet.
+- Wemos D1 Mini (dhcp, baudrate=115200) + RAMPS 1.4 + Atmega 2560: success
 
 ## Host Side
 To connect to the remote client, use `--device=tcp:<remote-ip>`; if you have multiple printers connected to the client, add `:<n>` like `:0` (default) or `:1` and so forth, this number corresponds with `/dev/ttyUSB<n>` on the client-side.
