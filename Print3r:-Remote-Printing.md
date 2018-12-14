@@ -24,7 +24,8 @@ You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-
 
 In the printer profile, and/or if you set with `--baudrate=...` when using `print3r`, choose the same baudrate as defined in the ESP3D settings.
 
-- Wemos D1 Mini (dhcp, baudrate=115200) + RAMPS 1.4 + Atmega 2560: success
+- ESP8266: **Wemos D1 Mini** (DHCP, baudrate=115200); Mainboard: RAMPS 1.4 + Atmega 2560; Wifi Hotspot: Belkin N600 2.4GHz 11g; `print3r`-host (Ubuntu 18.04 LTS) connected via Ethernet to Wifi Hotspot; 3D Printer: [Ashtar K #2](https://spiritdude.wordpress.com/3D-Printer-Ashtar-K): **success**
+  - 2.2hrs printjob finished correctly
 
 ## Host Side
 To connect to the remote client, use `--device=tcp:<remote-ip>`; if you have multiple printers connected to the client, add `:<n>` like `:0` (default) or `:1` and so forth, this number corresponds with `/dev/ttyUSB<n>` on the client-side.
