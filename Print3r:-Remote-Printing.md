@@ -19,7 +19,7 @@ Further, the printer must be connected with **common baudrate** like 9600, 19200
 - it is up to **you to secure your local network**, e.g. to put up firewall and secure the connnections 
 - by default port 3380 is used for `/dev/ttyUSB0`, and port 3381 for `/dev/ttyUSB1` and so forth
 
-### ESP3D (ESP8266/ESP32) Enhanced 3D Printer
+### WIFI ESP3D (ESP8266/ESP32) Enhanced 3D Printer
 You may attach an ESP8266 or ESP32 with [ESP3D firmware](https://github.com/luc-github/ESP3D), and connect it to the 3D printer controller board; once running configure through the web GUI the **Data Port:** `3380`. 
 
 In the printer profile, and/or if you set with `--baudrate=...` when using `print3r`, choose the same baudrate as defined in the ESP3D settings.
