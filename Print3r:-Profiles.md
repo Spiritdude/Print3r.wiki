@@ -29,6 +29,9 @@ The most common (slicer-independent) settings are:
 - `end_gcode`: Gcode to execute at end of print
 - `retraction_length`: general length of retraction [mm] (e.g. `2`mm)
 - `bed_temperature`: bed temperature [C] (e.g. `0` off, or `60`)
+- `skirts`: amount of skirts (e.g. `0` or `2`)
+- `brims`: amount of brimgs (e.g. `0` or `5`)
+- `rafts`: amount of raft layers (e.g. `0` or `1`)
 
 ## Adding New Printer
 
