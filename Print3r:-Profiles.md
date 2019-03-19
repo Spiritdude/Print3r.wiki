@@ -127,6 +127,10 @@ Print3r | Slic3r & Slic3 PE | Cura |
 n/a | `solid_infill_speed` [mm/s] | n/a
 **`bridge_speed`** [mm/s] | `bridge_speed` [mm/s] | `bridge_wall_speed` [mm/s]
 **`retract_speed`** [mm/s] | `retract_speed` [mm/s] | `retraction_speed` [mm/s]
+**Bed Adhesion** 
+**`skirts`** [int] | `skirts` [int] | `skirt_line_count` [int]
+**`brims`** [int] | `brim_width` [mm] | `brim_line_count` [int]
+**`rafts`** [int] | `raft_layers` [int] | `raft_surface_layers` [int]
 **Misc** (coming soon)
 n/a | `support_material_speed` [mm/s] | `speed_support` + `speed_support_[bottom,infill,roof]` [mm/s]
 n/a | `support_material_interface_speed` [mm/s] | `speed_support_interface` [mm/s]
