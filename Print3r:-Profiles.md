@@ -32,8 +32,8 @@ The most common (slicer-independent) settings are:
 - `skirts`: amount of skirts (e.g. `0` or `2`)
 - `brims`: amount of brimgs (e.g. `0` or `5`)
 - `rafts`: amount of raft layers (e.g. `0` or `1`)
-- `support`: `'none'`, `'bed'` or `'everywhere'`
-- `seam`: `'aligned'`, `'random'`, '`rear'`, or `'nearest'`
+- `support`: `none`, `bed` or `everywhere`
+- `seam`: `aligned`, `random`, `rear`, or `nearest`
 
 ## Adding New Printer
 
