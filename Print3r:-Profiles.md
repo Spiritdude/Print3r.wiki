@@ -135,7 +135,7 @@ n/a | `solid_infill_speed` [mm/s] | n/a
 **`rafts`** [int] | `raft_layers` [int] | `raft_surface_layers` [int]
 **Misc** 
 **support** ["none", "bed" or "everywhere"] | `support_material` [0,1] | `support_enable` [0,1,'True','False']
-| - | - | `support_type` ['buildplate','everywhere']
+| - | `support_material_buildplate_only` [0,1] | `support_type` ['buildplate','everywhere']
 **`support_angle`** [degrees] | `support_material_angle` [degrees] | `support_angle` [degrees]
 **`seam`** ["aligned", "nearest", "random", "rear"] | `seam_position` ['random','nearest','aligned'], + 'rear' PE only | `z_seam_type` ['shortest','random','sharpest_corner','back']
 **Coming soon** (not yet implemented)
