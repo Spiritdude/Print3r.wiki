@@ -131,14 +131,15 @@ n/a | `solid_infill_speed` [mm/s] | n/a
 **`skirts`** [int] | `skirts` [int] | `skirt_line_count` [int]
 **`brims`** [int] | `brim_width` [mm] | `brim_line_count` [int]
 **`rafts`** [int] | `raft_layers` [int] | `raft_surface_layers` [int]
-**Misc** (coming soon)
+**Misc** 
+**support** ["none", "bed" or "everywhere"] | `support_material` [0,1] | `support_enable` [0,1,'True','False']
+| - | - | `support_type` ['buildplate','everywhere']
+**seam** ["aligned", "nearest", "random", "rear"] | `seam_position` ['random','nearest','aligned'], + 'rear' PE only | `z_seam_type` ['shortest','random','sharpest_corner','back']
+**Coming soon* (not yet implemented)
 n/a | `support_material_speed` [mm/s] | `speed_support` + `speed_support_[bottom,infill,roof]` [mm/s]
 n/a | `support_material_interface_speed` [mm/s] | `speed_support_interface` [mm/s]
 n/a | `bottom_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
 n/a | `top_solid_infill_speed` [mm/s] | `speed_topbottom` [mm/s]
-n/a | `support_material` [0,1] | `support_enable` [0,1,'True','False']
-n/a | n/a | `support_type` ['buildplate','everywhere']
-n/a | `seam_position` ['random','nearest','aligned'] 1) | `z_seam_type` ['shortest','random','sharpest_corner','back'] 1)
 
 1) Slic3r's Z seam alignment 'random' is truly random along the perimeter, whereas CuraEngine's 'random' alignment seeks a random corner if possible.
 
