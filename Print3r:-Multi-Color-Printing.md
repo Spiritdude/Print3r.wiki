@@ -1,4 +1,6 @@
-Since 0.2.3 `--prepend-gcode=...` and `--layer-gcode=...` are available to ease multi-color printing:
+Few hints printing in multi color:
+
+- `--prepend-gcode=...` and `--layer-gcode=...` are available to ease multi-color printing (available since 0.2.3)
 
 ## Prepend Gcode
 `--prepend-gcode=...` gets added to your existing `start_gcode`, ideal to set mixing ratio or select an extruder, like
