@@ -45,3 +45,5 @@ prints fading between filament #1 to #2 (A->B) hollow cube.
 ```
 
 prints color A -> B -> C hollow cube.
+
+See [examples with photos at spiritdude.wordpress.com](https://spiritdude.wordpress.com/2019/04/11/3d-printing-ashtar-k-2-with-diamond-hotend-multi-color-with-ramps-1-4/) using this feature.
