@@ -36,12 +36,12 @@ and for sake of simplicity, additionally:
 
 ### Examples
 ```
-% print3r --printer=ashtar-k-2-e3 --slice=cura "--layer-gcode=M165 A${a2} B{$b2} C0" --scad --fill-density=0 print 'cube(20)'
+% print3r --printer=ashtar-k-2-e3 --slicer=cura "--layer-gcode=M165 A${a2} B{$b2} C0" --scad --fill-density=0 print 'cube(20)'
 ```
 prints fading between filament #1 to #2 (A->B) hollow cube.
 
 ```
-% print3r --printer=ashtar-k-2-e3 --slicer=cura "--layer-gcode=M165 A${a33} B{$b33} C${c33}" --scad --fill-density=0 print 'cube(20)'
+% print3r --printer=ashtar-k-2-e3 --slicer=cura "--layer-gcode=M165 A${a3} B{$b3} C${c3}" --scad --fill-density=0 print 'cube(20)'
 ```
 
 prints color A -> B -> C hollow cube.
