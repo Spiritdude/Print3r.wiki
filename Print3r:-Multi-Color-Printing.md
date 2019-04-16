@@ -25,9 +25,9 @@ and for sake of simplicity, additionally:
 - `b2`: fades 0..1 (top)
 
 3 colors with 3 phases:
-- `a33`: fades 1..0 first 1/2 (bottom)
-- `b33`: fades 0..1..0 (middle)
-- `c33`: fades 0..1 second 1/2 (top)
+- `a3`: fades 1..0 first 1/2 (bottom)
+- `b3`: fades 0..1..0 (middle)
+- `c3`: fades 0..1 second 1/2 (top)
 
 3 colors with 4 phases:
 - `a34`: fades 1..0..0..1 (bottom & top)
