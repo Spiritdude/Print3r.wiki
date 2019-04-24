@@ -7,6 +7,15 @@ Few hints printing in multi-color:
 ```
 given you have 3 extruders in mixing mode like with Diamond Hotend and just print with filament #3 (C), printing a hollow cube.
 
+```
+slicer-start-gcode
+start_gcode
+prepend_gcode
+slicer-gcode
+end_gcode
+slicer-end-gcode
+```
+
 ## Layer Gcode
 Following variables are available (slicer=`cura`,`slic3r` or `slic3r-pe`), which can be used as `${variable}` then:
 
