@@ -5,7 +5,7 @@ Few hints printing in multi-color:
 ## Prepend Gcode
 `--prepend-gcode=...` gets added to your existing `start_gcode`, ideal to set mixing ratio or select an extruder, like
 ```
-% print3r --printer=asthar-k-2-e3 "--prepend-gcode=M165 C1" --scad --fill-density=0 print 'cube(20)'
+% print3r --printer=ashtar-k-2-e3 "--prepend-gcode=M165 C1" --scad --fill-density=0 print 'cube(20)'
 ```
 given you have 3 extruders in mixing mode like with Diamond Hotend and just print with filament #3 (C), printing a hollow cube.
 
