@@ -54,3 +54,37 @@ prints fading between filament #1 to #2 (A->B) hollow cube.
 prints color A -> B -> C hollow cube.
 
 See [examples with photos at spiritdude.wordpress.com](https://spiritdude.wordpress.com/2019/04/11/3d-printing-ashtar-k-2-with-diamond-hotend-multi-color-with-ramps-1-4/) using this feature.
+
+## Material/Color per Piece
+Currently only `slic3r` provides proper multi-material / multi-color support via command-line using **AMF format**, each material defined in AMF becomes enumerated with **tool 0** to **tool N** with Gcode `T0`, `T1`, `T<N>` etc.  
+
+In order to set material/color per piece there are two options available:
+
+### Define Color-Mix per Tool
+```
+M163 S0 P0   ; A=0
+M163 S1 P1   ; B=1
+M163 S2 P0   ; C=0
+M164 S0      ; T0 = A=0,B=1,C=0
+
+M163 S0 P1   ; A=1
+M163 S1 P1   ; B=1
+M163 S2 P0   ; C=0
+M164 S1      ; T1 = A=1,B=1,C=0
+```
+
+### Remap Tools
+You also remap the tools (`T<n>`) with `--toolmap=...` to another Gcode:
+```
+print3r --printer=ashtar-k-2-e3 "--toolmap=T0:M165 C1,T1:M165 A0.5 B0.5" print sample.amf
+```
+which essentially defines color-mixes (`M165`) per tool: 
+- `T0` = A=0, B=0, C=1 mixing ratio
+- `T1` = A=0.5, B=0.5, C=0 mixing ratio
+
+`--toolmap=<setting>`, whereas settings can be `T<num>` '`:`' `<new code>` and concat multiple mappings with '`,`'.
+
+## M163+M164 vs M165
+
+- `M163` and `M164` defines mixing ratios per tool, parts are relative to each other
+- `M165` defines mixing ratio, parts must add to 1.0 (will be scaled if it does not)
