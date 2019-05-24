@@ -102,7 +102,7 @@ which essentially defines color-mixes (`M165`) per tool:
 - `r`: 0..1 (e.g. `${layer_relative}`)
 - `n`: n values (2 or 3)
 - `p`: phases (if `n==3` p = 3 or 4)
-- example: `&phases(3,3)` => 
+- example: `&phases(${layer_relative},3,3)`
 
 ## M163+M164 vs M165
 
