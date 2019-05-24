@@ -9,7 +9,6 @@ Either go to
 or on Debian/Ubuntu:
 ```
 % sudo apt install slic3r slic3r-prusa3d
-% sudo ln -s /usr/bin/slic3r-prusa3d /usr/bin/slic3r-prusa
 ```
 
 ## Usage
