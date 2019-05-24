@@ -56,7 +56,7 @@ prints color A -> B -> C hollow cube.
 See [examples with photos at spiritdude.wordpress.com](https://spiritdude.wordpress.com/2019/04/11/3d-printing-ashtar-k-2-with-diamond-hotend-multi-color-with-ramps-1-4/) using this feature.
 
 ## Material/Color per Piece
-Currently only `slic3r` provides proper multi-material / multi-color support via command-line using **AMF format**, each material defined in AMF becomes enumerated with **tool 0** to **tool N** with Gcode `T0`, `T1`, `T<N>` etc.  
+Currently only `slic3r` & `slic3r-pe` provides proper multi-material / multi-color support via command-line using **AMF format**, each material defined in AMF becomes enumerated with **tool 0** to **tool N** with Gcode `T0`, `T1`, `T<N>` etc.  
 
 In order to set material/color per piece there are two options available:
 
@@ -83,6 +83,26 @@ which essentially defines color-mixes (`M165`) per tool:
 - `T1` = A=0.5, B=0.5, C=0 mixing ratio
 
 `--toolmap=<setting>`, whereas settings can be `T<num>` '`:`' `<new code>` and concat multiple mappings with '`,`'.
+
+### Inline Functions
+
+`**&toolcolor(n,a,b,c,d,e)**`
+- `n`: number of tool (0,1,2 ..)
+- `a`, `b`, `c`, ...: channel (`a` or Extruder 1 (E0 in Marlin)), etc.
+- example: `&toolcolor(n,${a2},${b2},0)` defines T0 to `A=${a2}, B=${b2}, C=0`
+
+`**hsl2cmy(h,s,l)**`
+- `h`: hue 0..360 degrees
+- `s`: saturation 0..1 (ignored)
+- `l`: lightness 0..1 (ignored)
+- converts CMY in 0..1 fractions.
+- example: `&hsl2cmy(0,1,0.5)` => `0 0.5 0.5`
+
+`**&phases(r,n,p)**`
+- `r`: 0..1 (e.g. `${layer_relative}`)
+- `n`: n values (2 or 3)
+- `p`: phases (if `n==3` p = 3 or 4)
+- example: `&phases(3,3)` => 
 
 ## M163+M164 vs M165
 
