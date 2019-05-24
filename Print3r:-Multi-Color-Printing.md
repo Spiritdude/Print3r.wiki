@@ -86,19 +86,19 @@ which essentially defines color-mixes (`M165`) per tool:
 
 ### Inline Functions
 
-`**&toolcolor(n,a,b,c,d,e)**`
+**`&toolcolor(n,a,b,c,d,e)`**
 - `n`: number of tool (0,1,2 ..)
 - `a`, `b`, `c`, ...: channel (`a` or Extruder 1 (E0 in Marlin)), etc.
 - example: `&toolcolor(n,${a2},${b2},0)` defines T0 to `A=${a2}, B=${b2}, C=0`
 
-`**hsl2cmy(h,s,l)**`
+**`&hsl2cmy(h,s,l)`**
 - `h`: hue 0..360 degrees
 - `s`: saturation 0..1 (ignored)
 - `l`: lightness 0..1 (ignored)
 - converts CMY in 0..1 fractions.
 - example: `&hsl2cmy(0,1,0.5)` => `0 0.5 0.5`
 
-`**&phases(r,n,p)**`
+**`&phases(r,n,p)`**
 - `r`: 0..1 (e.g. `${layer_relative}`)
 - `n`: n values (2 or 3)
 - `p`: phases (if `n==3` p = 3 or 4)
