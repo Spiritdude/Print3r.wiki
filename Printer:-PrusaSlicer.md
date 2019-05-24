@@ -1,5 +1,4 @@
-## New Name: PrusaSlicer
-As of Slic3r PE (Prusa Edition) 2.0 the slicer was renamed to **PrusaSlicer** 2.0. Slic3r PE pre 2.0 is still supported via `--slicer=slic3r-pe`, post 2.0 additionally `--slicer=prusa` (print3r 0.2.5 or later) is available.
+As of Slic3r PE 2.0 the slicer was renamed to **PrusaSlicer** 2.0 and available `--slicer=prusa` (since `print3r` 0.2.5+).
 
 ## Installation
 Either try latest unstable version:
