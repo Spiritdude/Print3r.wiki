@@ -26,7 +26,7 @@ after that `/usr/local/bin/prusa-slicer` and `/usr/local/share/PrusaSlicer/` is 
 
 See [prusa/base.ini](https://github.com/Spiritdude/Print3r/blob/master/settings/slicer/prusa/base.ini)
 
-and
+### Misc options:
 ```
  --avoid-crossing-perimeters
                      Optimize travel moves in order to minimize the crossing of perimeters. This is
@@ -437,7 +437,9 @@ and
                      output G-code. It is used to compensate for bad Z endstop position: for example,
                      if your endstop zero actually leaves the nozzle 0.3mm far from the print bed,
                      set this to -0.3 (or fix your endstop). (mm, default: 0)
-Advanced:
+```
+### Advanced:
+```
  --bridge-flow-ratio N
                      This factor affects the amount of plastic for bridging. You can decrease it
                      slightly to pull the extrudates and prevent sagging, although default settings
@@ -459,7 +461,9 @@ Advanced:
                      The object will be grown/shrunk in the XY plane by the configured value
                      (negative = inwards, positive = outwards). This might be useful for fine-tuning
                      hole sizes. (mm, default: 0)
-Extruders:
+```
+### Extruders:
+```
  --extruder N        The extruder to use (unless more specific extruder settings are specified). This
                      value overrides perimeter and infill extruders, but not the support extruders.
  --infill-extruder N The extruder to use when printing infill. (default: 1)
@@ -480,7 +484,9 @@ Extruders:
  --wipe-into-objects Object will be used to purge the nozzle after a toolchange to save material that
                      would otherwise end up in the wipe tower and decrease print time. Colours of the
                      objects will be mixed as a result.
-Extrusion Width:
+```
+### Extrusion Width:
+```
  --external-perimeter-extrusion-width N
                      Set this to a non-zero value to set a manual extrusion width for external
                      perimeters. If left zero, default extrusion width will be used if set, otherwise
@@ -524,7 +530,9 @@ Extrusion Width:
                      get a smoother finish. If left zero, default extrusion width will be used if
                      set, otherwise nozzle diameter will be used. If expressed as percentage (for
                      example 90%) it will be computed over layer height. (mm or %, default: 0)
-Infill:
+```
+### Infill:
+```
  --bottom-fill-pattern, --external-fill-pattern, --solid-fill-pattern
                      Fill pattern for bottom infill. This only affects the bottom external visible
                      layer, and not its adjacent solid shells. (rectilinear, concentric,
@@ -559,7 +567,10 @@ Infill:
                      Fill pattern for top infill. This only affects the top visible layer, and not
                      its adjacent solid shells. (rectilinear, concentric, hilbertcurve,
                      archimedeanchords, octagramspiral; default: rectilinear)
-Layers and Perimeters:
+```
+
+### Layers and Perimeters:
+```
  --bottom-solid-layers N
                      Number of solid layers to generate on bottom surfaces. (default: 3)
  --ensure-vertical-shell-thickness
@@ -594,7 +605,10 @@ Layers and Perimeters:
                      collapse them into a single trace).
  --top-solid-layers N
                      Number of solid layers to generate on top surfaces. (default: 3)
-Machine limits:
+```
+
+### Machine limits:
+```
  --machine-max-acceleration-e N
                      Maximum acceleration of the E axis (mm/s², default: 10000,5000)
  --machine-max-acceleration-extruding N
@@ -627,7 +641,9 @@ Machine limits:
                      Minimum feedrate when extruding (M205 S) (mm/s, default: 0,0)
  --machine-min-travel-rate N
                      Minimum travel feedrate (M205 T) (mm/s, default: 0,0)
-Speed:
+```
+### Speed:
+```
  --bridge-speed N    Speed for printing bridges. (mm/s, default: 60)
  --external-perimeter-speed N
                      This separate setting will affect the speed of external perimeters (the visible
@@ -655,7 +671,9 @@ Speed:
                      to get a nicer surface finish. This can be expressed as a percentage (for
                      example: 80%) over the solid infill speed above. Set to zero for auto. (mm/s or
                      %, default: 15)
-Support material:
+```
+### Support material:
+```
  --dont-support-bridges
                      Experimental option for preventing support material from being generated under
                      bridged areas.
