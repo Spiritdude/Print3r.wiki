@@ -9,7 +9,7 @@ This is the main manual, see also on right-hand side for some additional more in
 
 commands:
 - `print`: print the part (and perform necessary conversions to achieve print)
-- `slice`: just slice the part to gcode with slic3r, slicer-pe or cura
+- `slice`: just slice the part to gcode with slic3r, slic3r-pe or cura
 - `preview`: preview print as gcode
 - `render`: render image of print
 - `gcode`: send Gcode from command-line
