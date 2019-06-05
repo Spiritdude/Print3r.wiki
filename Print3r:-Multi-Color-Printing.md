@@ -73,8 +73,8 @@ M163 S2 P0   ; C=0
 M164 S1      ; T1 = A=1,B=1,C=0
 ```
 
-### Remap Tools
-You also remap the tools (`T<n>`) with `--toolmap=...` to another Gcode:
+### Map & Remap Tools
+You also map the tools (`T<n>`) with `--toolmap=...` to another Gcode:
 ```
 print3r --printer=ashtar-k-2-e3 "--toolmap=T0:M165 C1,T1:M165 A0.5 B0.5" print sample.amf
 ```
@@ -84,6 +84,10 @@ which essentially defines color-mixes (`M165`) per tool:
 
 `--toolmap=<setting>`, whereas settings can be `T<num>` '`:`' `<new code>` and concat multiple mappings with '`,`'.
 
+Additionally `--toolremap` is available as a 2nd stage mapping stage, where T<n> can be remapped again, e.g. exchanging tools:
+```
+print3r --printer=ashtar-k-2-e3 --toolremap=T0:T1,T1:T0 print sample.amf
+```
 ### Inline Functions
 
 **`&toolcolor(n,a,b,c,d,e)`**
