@@ -84,7 +84,7 @@ which essentially defines color-mixes (`M165`) per tool:
 
 `--toolmap=<setting>`, whereas settings can be `T<num>` '`:`' `<new code>` and concat multiple mappings with '`,`'.
 
-Additionally `--toolremap` is available as a 2nd stage mapping stage, where T<n> can be remapped again, e.g. exchanging tools:
+Additionally `--toolremap` is available as a 2nd stage mapping stage, where `T<n>` can be remapped again, e.g. exchanging tools:
 ```
 print3r --printer=ashtar-k-2-e3 --toolremap=T0:T1,T1:T0 print sample.amf
 ```
