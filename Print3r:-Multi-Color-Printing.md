@@ -27,9 +27,13 @@ Layer:
 
 and for sake of simplicity, additionally:
 
-2 colors with 2 phases:
+2 colors with 1 phase:
 - `a2`: fades 1..0 (bottom)
 - `b2`: fades 0..1 (top)
+
+2 colors with 2 phases:
+- `a22`: fades 1..0..1
+- `b22`: fades 0..1..0
 
 3 colors with 3 phases:
 - `a3`: fades 1..0 first 1/2 (bottom)
@@ -105,7 +109,7 @@ print3r --printer=ashtar-k-2-e3 --toolremap=T0:T1,T1:T0 print sample.amf
 **`&phases(r,n,p)`**
 - `r`: 0..1 (e.g. `${layer_relative}`)
 - `n`: n values (2 or 3)
-- `p`: phases (if `n==3` p = 3 or 4)
+- `p`: phases (`n=2`: [ 1 (default), 2 ], `n=3`: [ 3 (default), 4 ])
 - example: `&phases(${layer_relative},3,3)`
 
 ## M163+M164 vs M165
