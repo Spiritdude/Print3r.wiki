@@ -8,7 +8,8 @@ Use CuraEngine as slicer with `--slicer=cura` when calling `print3r`.
 - `sudo apt remove libprotobuf-dev libarcus-dev`
 - build `libprotobuf` and `libArcus` according the build instructions at [CuraEngine](https://github.com/Ultimaker/CuraEngine)
 
-Install **particular version** of CuraEngine from github: 
+## CuraEngine 3.x (`cura`)
+Install a particular version (3.5.0) of CuraEngine from github: 
 ```
 git clone https://github.com/Ultimaker/CuraEngine
 cd CuraEngine
@@ -16,7 +17,21 @@ git reset --hard f6cad3aad0a000e99ea64c031d0b06cdb4482599
 ```
 and then build it.
 
-Eventually `sudo make install` within CuraEngine `build/` to install `CuraEngine` system-wide and `print3r` will use it.
+Eventually `sudo make install` within CuraEngine `build/` to install `CuraEngine` system-wide and `print3r` will use it when you `--slicer=cura`.
+
+## CuraEngine 4.x (`cura4`)
+Since `print3r` 0.2.8 CuraEngine-4.2.0 is supported: 
+```
+wget https://github.com/Ultimaker/CuraEngine/archive/4.2.0.tar.gz
+tar xfvz 4.2.0.tar.gz
+cd CuraEngine-4.2.0/
+```
+In case you build another version than 4.2.0, make sure you download the corresponding `fdmprinter.def.json` as well:
+```
+cd settings/slicer/cura4/ 
+wget https://github.com/Ultimaker/Cura/blob/master/resources/definitions/fdmprinter.def.json
+```
+Eventually install CuraEngine-4.2.0 (or later) system-wide with `sudo cp build/CuraEngine /usr/local/bin/CuraEngine4` and `print3r` will use it when you `--slicer=cura4`.
 
 ## Usage
 
