@@ -134,10 +134,13 @@ n/a | `solid_infill_speed` [mm/s] | n/a
 **`brims`** [int] | `brim_width` [mm] | `brim_line_count` [int]
 **`rafts`** [int] | `raft_layers` [int] | `raft_surface_layers` [int]
 **Misc** 
-**support** ["none", "bed" or "everywhere"] | `support_material` [0,1] | `support_enable` [0,1,'True','False']
+**`support`** ["none", "bed" or "everywhere"] | `support_material` [0,1] | `support_enable` [0,1,'True','False']
 | - | `support_material_buildplate_only` [0,1] | `support_type` ['buildplate','everywhere']
 **`support_angle`** [degrees] | `support_material_angle` [degrees] | `support_angle` [degrees]
 **`seam`** ["aligned", "nearest", "random", "rear"] | `seam_position` ['random','nearest','aligned'], + 'rear' PE only | `z_seam_type` ['shortest','random','sharpest_corner','back']
+**`cool_fan_speed`** [%] | n/a | `cool_fan_speed` [%]
+**`cool_fan_speed_max`** [%] | `max_fan_speed` [%] | `cool_fan_speed_max` [%]
+**`cool_fan_speed_min`** [%] | `min_fan_speed` [%] | `cool_fan_speed_min` [%]
 **Coming soon** (not yet implemented)
 n/a | `support_material_speed` [mm/s] | `speed_support` + `speed_support_[bottom,infill,roof]` [mm/s]
 n/a | `support_material_interface_speed` [mm/s] | `speed_support_interface` [mm/s]
