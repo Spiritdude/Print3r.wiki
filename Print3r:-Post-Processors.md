@@ -5,6 +5,8 @@ First define a post-processing step within command-line or in a printer profile:
 ```
 post_<name> = my_processor %i -o %o
 ```
+whereas `%i` stands for input file, and `%o` for output file, as those are dynamically created, you just use the place-holders.
+
 Example:
 ```
 post_inkin = ikgcode %i -o %o
