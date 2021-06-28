@@ -52,7 +52,7 @@ Render the Gcode into an image:
 ## Usage Overview
 
 ```
-Print3r (print3r) 0.2.0 USAGE: [<options>] <cmd> <file1> [<...>]
+Print3r (print3r) 0.3.6 USAGE: [<options>] <cmd> <file1> [<...>]
 
    options:
       --verbose or -v or -vv  increase verbosity
@@ -60,16 +60,24 @@ Print3r (print3r) 0.2.0 USAGE: [<options>] <cmd> <file1> [<...>]
       --baudrate=<n>          set baudrate, default: 115200
       --device=<d>            set device, default: /dev/ttyUSB0
       --slicer=<slicer>       set slicer, default: slic3r
-                                 slic3r, slic3r-pe, cura-legacy, cura
+                                 slic3r, slic3r-pe, prusa, cura-legacy, cura
+                                 slicer4rtn, cura-slicer, 5dmaker
       --printer=<name>        config of printer, default: default
       --version               display version and exit
       --output=<file>         define output file for 'slice' and 'render' command
       --scad                  consider all arguments as actual OpenSCAD code (not files)
       --scadlib=<files>       define OpenSCAD files separated by "," or ":"
+      --prepend-gcode=...     add manually start-gcode
+      --layer-gcode=...       insert gcode at layer change
+      --display_update=off    turn built-in display updates off
+      --post_<stage>=...      define a post-processing stage (use '%i' input file, '%o' output file)
+      --post=<stage>[,<stage>]  apply post-processing stage(s)
       part preprocessing:
          --random-placement   place print randomly on the bed
          --auto-center        place print in the center
          --multiply-part=<n>  multiply part(s)
+            --rows=<n>           define rows for multiplied parts
+            --cols=<n>           define cols for multiplied parts
          --scale=<x>,<y>,<z>     scale part x,y,z (absolute if 'mm' is appended)
          --scale=<f>             scale part f,f,f
          --rotate=<x>,<y>,<z>    rotate x,y,z
