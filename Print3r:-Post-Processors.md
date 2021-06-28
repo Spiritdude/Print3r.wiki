@@ -1,6 +1,6 @@
 A post-processor is a third-party program which takes G-code and converts or alters it before it's saved, sent to a 3D printer or otherwise is used.
 
-# Define Post-Processor
+## Define Post-Processor
 First define a post-processing step within command-line or in a printer profile:
 ```
 post_<name> = my_processor %i -o %o
@@ -12,7 +12,7 @@ Example:
 post_paxinkin = ikgcode pax.ikp.json %i -o %o
 ```
 
-# Using Post-Processors
+## Using Post-Processors
 You can use a defined post-processor on the command-line or in a printer profile:
 ```
 post=<name>
