@@ -13,7 +13,7 @@ post_paxinkin = ikgcode pax.ikp.json %i -o %o
 ```
 
 ## Using Post-Processors
-You can use a defined post-processor on the command-line or in a printer profile:
+You can use a defined post-processor by name on the command-line or in a printer profile:
 ```
 post=<name>
 ```
