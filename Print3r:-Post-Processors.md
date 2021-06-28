@@ -9,7 +9,7 @@ whereas `%i` stands for input file, and `%o` for output file, as those are dynam
 
 Example:
 ```
-post_inkin = ikgcode %i -o %o
+post_paxinkin = ikgcode pax.ikp.json %i -o %o
 ```
 
 # Using Post-Processors
@@ -23,5 +23,5 @@ post=<name1>,<name2>
 ```
 or 
 ```
-% print3r --printer=ashtar-k-2-pax print xyzHollowCalibrationCubeV2.stl --post=inkin
+% print3r --printer=ashtar-k-2-pax print xyzHollowCalibrationCubeV2.stl --post=paxinkin
 ```
